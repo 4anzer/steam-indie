@@ -5,8 +5,10 @@ const active=[];
 export const clear=()=>active.splice(0).forEach(c=>c.destroy());
 function color(name){return getComputedStyle(document.documentElement).getPropertyValue('--'+name).trim()}
 function palette(){return [color('accent'),color('alt'),'#7587ca','#b5943b','#ae6ca2','#539db6']}
+function motion(){return!window.matchMedia('(prefers-reduced-motion: reduce)').matches}
 function base(labels){
-  return {data:{labels,datasets:[]},options:{animation:false,responsive:true,maintainAspectRatio:false,
+  const animate=motion();
+  return {data:{labels,datasets:[]},options:{animation:animate?{duration:700,easing:'easeOutQuart'}:false,responsive:true,maintainAspectRatio:false,
     interaction:{mode:'index',intersect:false},layout:{padding:{top:12,right:10}},
     plugins:{legend:{display:false},tooltip:{backgroundColor:'#142e2b',padding:11,displayColors:false}},
     scales:{x:{ticks:{color:color('dim'),maxRotation:0,autoSkipPadding:14},border:{display:false},grid:{display:false}},

@@ -230,6 +230,11 @@ function render(){
     if(!result.decision?.empty)content+=evidence(result.evidence);
   }
   $('report').innerHTML=content;
+  let step=0;
+  for(const el of $('report').querySelectorAll('.stat,.box,.result')){
+    el.style.setProperty('--enter-delay',`${Math.min(step,7)*40}ms`);
+    step++;
+  }
   icons();charts.forEach(draw=>draw());
   $('download').disabled=!csv.length;
 }
