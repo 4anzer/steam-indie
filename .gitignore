@@ -9,6 +9,7 @@ __pycache__/
 .vercel/
 node_modules/
 web/dist/
+web/server/catalog.json.gz
 data/cache/
 data/raw/*.zip
 data/raw/*.part

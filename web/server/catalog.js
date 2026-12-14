@@ -1,7 +1,7 @@
-import {readFile} from 'node:fs/promises';
+import packed from './snapshot.json' with {type:'json'};
+import manifest from './manifest.json' with {type:'json'};
 import {createHash} from 'node:crypto';
 import {gunzipSync} from 'node:zlib';
-import {join} from 'node:path';
 
 let cached, client, expires = 0;
 async function load() {
@@ -16,9 +16,8 @@ async function load() {
     bytes = Buffer.from(doc.gzip.value());
     meta = doc.meta;
   } else {
-    const dir = join(process.cwd(),'server');
-    bytes = await readFile(join(dir,'catalog.json.gz'));
-    meta = JSON.parse(await readFile(join(dir,'manifest.json'),'utf8'));
+    bytes = Buffer.from(packed.gzip,'base64');
+    meta = manifest;
   }
   if(createHash('sha256').update(bytes).digest('hex') !== meta.sha256) throw new Error('Arsip berubah');
   const {genres,tags,rows}=JSON.parse(gunzipSync(bytes));

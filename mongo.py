@@ -1,5 +1,6 @@
 """Sinkronkan game ke MongoDB dan ekspor versi baca untuk web, tanpa kredensial."""
 import argparse
+import base64
 import gzip
 import hashlib
 import json
@@ -101,9 +102,8 @@ def export(db):
     db.exports.replace_one({"_id":SOURCE},{"_id":SOURCE,"gzip":body,"meta":meta},upsert=True)
     if hashlib.sha256(db.exports.find_one({"_id":SOURCE})["gzip"]).hexdigest()!=digest:
         raise ValueError("Verifikasi ekspor MongoDB gagal")
-    temp = DEST/"catalog.tmp"
-    temp.write_bytes(body)
-    temp.replace(DEST/"catalog.json.gz")
+    # Modul JSON diimpor secara statis agar pengemas server menyertakannya.
+    save(DEST/"snapshot.json",{"gzip":base64.b64encode(body).decode("ascii")})
     save(DEST/"manifest.json",meta)
     print("Ekspor MongoDB",n,"game,",len(body),"byte. Audit Simulation",check)
 
