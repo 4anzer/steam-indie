@@ -1,55 +1,30 @@
-# Panduan demo kelas (3 menit)
+﻿# Demo Rilis Indie dalam tiga menit
 
-Alur singkat untuk mempresentasikan temuan di `docs/hasil.md`. Pakai angka dari dokumen itu saja; jangan menambah estimasi baru. Buka dashboard atau ringkasan visual bila sudah siap; bila belum, cukup layar teks hasil.
+Buka [Ringkasan](https://rilis-indie.vercel.app/) dengan periode 2020–2025 dan filter Indie. Untuk mengulang demo, muat ulang halaman dan periksa kembali filter. Gunakan [hasil analisis](hasil.md) sebagai acuan.
 
-## Tujuan demo
+### 0:00–0:30 · Tunjukkan cakupan data
 
-Dalam tiga menit, kelas memahami: **kisaran harga lebih konsisten daripada genre dan bulan**, lalu mendengar satu rekomendasi awal yang hati-hati beserta batas datanya.
+“Kalau saya mau membuat game indie, berapa harga yang layak saya uji dan kapan sebaiknya saya rilis? Dari 144.946 game di katalog, ada 58.490 game berlabel Indie yang dirilis pada 2020 sampai 2025. Saya pakai kelompok ini sebagai pembanding.”
 
-## Alur waktu
+### 0:30–1:25 · Pilih [Rekomendasi](https://rilis-indie.vercel.app/#choice)
 
-| Menit | Langkah | Apa yang dikatakan / ditunjuk |
-| ---: | --- | --- |
-| 0:00–0:20 | Buka & janji | “Saya paparkan satu keputusan harga dari data Steam indie, lalu satu kandidat jadwal—dan apa yang tidak bisa saya klaim.” |
-| 0:20–0:50 | Temuan utama | Tunjuk kalimat kunci: kelompok **US$10 hingga di bawah US$20** memimpin indeks pilihan di **tiga** periode pembanding. Genre/bulan juara bisa berganti. |
-| 0:50–1:40 | Kandidat awal | Filter Indie 2020–2025: katalog terlihat **58.490** game. Pilihan teratas skenario awal: **Simulation + April**, kelas harga 10–&lt;20, **126** game pembanding, median harga **US$13,99**. Sebut risiko: **63/126** masih di rentang pemilik terendah (**50%**). |
-| 1:40–2:20 | Sensitivitas | Tunjuk tabel tiga periode: 2020–2025 → Simulation April; 2021–2025 → **Strategy Februari**; 2020–2024 → Simulation April lagi. “Jadi saya uji konsep dulu, belum kunci bulan produksi.” |
-| 2:20–2:45 | Batas data | Satu napas: owners = estimasi rentang; omzet = proksi kotor; banyak game tanpa pemilik/ulasan; model historis **bukan** ramalan penjualan. |
-| 2:45–3:00 | Tutup | Bacakan kalimat simpulan di bawah (atau parafrase singkat). |
+Biarkan genre otomatis dan batas harga US$20. Tunjukkan jumlah pembanding dan indikator risiko.
 
-## Kalimat simpulan (dari hasil.md)
+“Dari 243 kombinasi yang memenuhi syarat, pilihan pertama adalah game simulasi yang dirilis pada April. Ada 126 game pembanding di kisaran sepuluh sampai di bawah dua puluh dolar. Harga tengahnya 13,99 dolar. Tapi lihat angka risiko ini. Separuh dari 126 game tadi masih berada di rentang jumlah pemilik terendah. Jadi, saya akan menguji minat pemain dulu.”
 
-> “Dari data yang saya analisis, hal yang paling konsisten adalah rentang harga sepuluh sampai di bawah dua puluh dolar. Pada periode awal, game simulasi yang rilis bulan April memberi kombinasi paling menarik. Ketika periode dipersempit, pilihan itu berubah. Saya akan menguji konsep dan harga lebih dulu sebelum menetapkan bulan peluncuran. Data pemilik masih berupa rentang, dan biaya produksi belum tersedia untuk menghitung laba.”
+### 1:25–2:10 · Ubah Periode menjadi 2021–2025
 
-## Yang ditunjuk di layar (opsional)
+“Begitu data tahun 2020 kita keluarkan, hasilnya berubah menjadi Strategy pada Februari. Ada 56 game pembanding. Kisaran harganya tetap sama. Artinya, saya lebih yakin untuk mulai menguji harga daripada langsung menentukan bulan rilis.”
 
-1. Kartu atau teks: “harga 10–&lt;20 konsisten”
-2. Baris tabel sensitivitas (tiga periode)
-3. Satu angka risiko 50% pada kelompok 126 game
-4. Kalimat simpulan di atas
+### 2:10–3:00 · Jelaskan batas keputusan
 
-Jangan membuka audit SQL, pipeline, atau model Random Forest kecuali ada pertanyaan—itu melebihi tiga menit.
+Buka **Metode & sumber** untuk memperlihatkan definisi indikator.
 
-## Yang tidak dikatakan
+“Jumlah pemilik di sini adalah estimasi. Harga juga bisa berubah karena diskon. Saat jumlah pemilik dikalikan dengan harga, hasilnya hanya perkiraan omzet kotor. Kita belum punya biaya produksi dan pemasaran untuk menghitung laba. Langkah berikutnya adalah menguji satu konsep game dengan harga acuan 13,99 dolar dan melihat tanggapan calon pemain.”
 
-- Klaim “Simulation April pasti sukses”
-- Klaim laba atau penjualan resmi Steam
-- Angka di luar `docs/hasil.md`
-- Janji bahwa menambah tag Exploration/Sandbox menaikkan penjualan (hasil.md melarang kesimpulan itu)
+## Jika ditanya dosen
 
-## Cadangan bila ada pertanyaan (15–30 dtk)
-
-| Pertanyaan tipikal | Jawaban singkat dari hasil.md |
-| --- | --- |
-| Kenapa skor genre Simulation hanya 5/100? | Pembandingnya seluruh 10.881 Simulation dalam anggaran; ranking kombinasi memakai 126 game sekelas harga & bulan—pertanyaan berbeda. |
-| Tag apa yang diuji? | Exploration skor peluang relatif tinggi tapi sampel kecil; Sandbox risiko lebih rendah; keduanya bisa beririsan—jangan simpulkan kausal. |
-| Data dari mana? | Kaggle v65 → bersih **144.946** game unik; owners/ulasan tidak lengkap untuk banyak baris. |
-
-## Checklist sebelum masuk kelas
-
-- [ ] Baca ulang `docs/hasil.md` (bagian keputusan awal + sensitivitas + kalimat simpulan)
-- [ ] Siapkan satu layar: harga konsisten + tabel 3 periode
-- [ ] Hafalkan angka inti: 10–&lt;20, Simulation April, 126, US$13,99, risiko 50%, Strategy Februari saat 2021–2025
-- [ ] Siapkan satu kalimat batas: “ini proksi, bukan laba”
-
-Sumber tunggal angka: `docs/hasil.md`. Detail keterbatasan panjang: `docs/keterbatasan.md`.
+- **Mengapa skor Simulation hanya 5 dari 100?** Skor genre menggunakan semua bulan dalam batas harga. Peringkat kombinasi membandingkan kelompok yang lebih spesifik menurut genre, bulan dan kelas harga, dengan penyesuaian risiko.
+- **Apakah risiko 50% berarti peluang gagal 50%?** Angka itu menunjukkan 63 dari 126 game pembanding berada di rentang pemilik terendah. Peluang gagal sebuah proyek baru belum diketahui.
+- **Di mana MongoDB digunakan?** Koleksi `steam_indie.games` menyimpan satu dokumen per game. Versi lokal mengambil hasil ekspor dari MongoDB. Server Vercel menghitung analisis dari salinan ekspor yang disertakan saat situs diterbitkan. Lihat [cara menjalankan dan memperbarui data](../README.md#cara-kerja-mongodb-dan-web).
+- **Bagaimana memeriksa angkanya?** Lihat [metode dan rumus](metode.md), [hasil lengkap](hasil.md) dan [keterbatasan](keterbatasan.md).

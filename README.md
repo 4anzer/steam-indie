@@ -1,6 +1,12 @@
 # Analisis Tren Rilis Game Steam untuk Keputusan Developer Indie
 
+[**Buka Rilis Indie di Vercel ↗**](https://rilis-indie.vercel.app/) · [Langsung ke rekomendasi](https://rilis-indie.vercel.app/#choice) · [Panduan demo kelas](docs/panduan-demo.md)
+
 **Rilis Indie** membandingkan genre, tag, harga, dan bulan rilis menggunakan 144.946 game unik dari 155.369 baris sumber. Dasbor web mengambil data hasil agregasi dari server. Versi Streamlit tersedia untuk analisis lokal, audit dan percobaan model.
+
+[![Ringkasan pasar game indie di Vercel](docs/rilis-indie.png)](https://rilis-indie.vercel.app/)
+
+**Coba tanpa instalasi.** Buka [Rekomendasi](https://rilis-indie.vercel.app/#choice) dengan batas harga US$20. Ubah periode dari 2020–2025 menjadi 2021–2025. Perhatikan perubahan genre dan bulan yang disarankan, lalu bandingkan jumlah game yang mendasari masing-masing hasil.
 
 ## Cara kerja MongoDB dan web
 
@@ -81,7 +87,7 @@ python -m streamlit run app.py --server.port 8517
 
 Pengujian dilakukan di Windows, Python 3.14.7. Jalur macOS dan Linux belum diuji. Pada Windows, ganti `python` dalam perintah lanjutan dengan `.\.venv\Scripts\python.exe` bila lingkungan virtual belum aktif.
 
-## Alur presentasi
+## Alur presentasi di Streamlit
 
 1. **Ringkasan** menampilkan game unik, median pemilik dan omzet, rata-rata rasio positif, cakupan API, audit dan model tambahan.
 2. **Tren rilis** membandingkan tahun, bulan kalender, atau beberapa genre. Panel samping memfilter rentang tahun dan harga USD, genre, tag, serta akses gratis atau berbayar. Semua filter berlaku bersamaan.
@@ -96,6 +102,13 @@ Pengujian dilakukan di Windows, Python 3.14.7. Jalur macOS dan Linux belum diuji
 
 ```text
 steam-indie/
+  mongo.py               Impor ke MongoDB dan ekspor katalog untuk web
+  mongo-audit.js         Pemeriksaan koleksi dengan mongosh
+  web/public/            Navigasi, filter, tema, grafik dan tabel web
+  web/api/               Fungsi Vercel untuk permintaan analisis
+  web/server/            Katalog ekspor MongoDB dan rumus perhitungan
+  web/tests/             Pengujian data dan rekomendasi web
+  web/vercel.json        Konfigurasi build dan hosting
   app.py                 Navigasi, filter dan penjelasan indikator
   pages_ui.py            Enam tampilan dan penjelasan rekomendasi
   display.py, visuals.py Grafik Plotly, tabel dan ekspor
@@ -165,7 +178,7 @@ python model.py
 - [Temuan untuk laporan](docs/hasil.md) menyajikan keputusan awal, sensitivitas, kualitas data dan hasil model.
 - [Keterbatasan](docs/keterbatasan.md) membahas estimasi SteamSpy, bias game yang bertahan, usia game dan harga setelah diskon.
 - `data/processed/audit.json` dan `audit_sql.csv` berisi asal data, jumlah baris, contoh AppID, nilai kosong dan hasil pemeriksaan.
-- `lintas_genre.csv`, `kandidat.csv`, `tag_terpilih.csv`, `sensitivitas.csv` dan `bukti.parquet` memuat perhitungan skenario awal. Perubahan filter di web dihitung langsung dari `games.parquet` dan tidak menimpa tabel contoh.
+- `lintas_genre.csv`, `kandidat.csv`, `tag_terpilih.csv`, `sensitivitas.csv` dan `bukti.parquet` memuat perhitungan skenario awal. Streamlit menghitung ulang filter dari `games.parquet`. Dasbor Vercel menghitungnya dari ekspor MongoDB. Keduanya mempertahankan tabel contoh.
 - `data/raw/kaggle.json`, `projection.json`, `all/`, `spy/` dan `store/` memungkinkan pemeriksaan sampai ke baris asal. Tautan aktif Steam dapat berbeda dari potret saat data diambil.
 
 Game tidak memiliki data biaya produksi dan pemasaran di sini. Skor membantu memilih hipotesis yang layak diuji. Skor tidak membuktikan laba optimal atau menjamin jumlah pembeli. Proyek akademik ini independen dan tidak mewakili Valve, SteamSpy atau Kaggle.
