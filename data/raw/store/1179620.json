@@ -1,0 +1,60 @@
+{
+  "retrieved": "2026-12-14T06:27:40.000079+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=1179620&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "1179620": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Journey of the Broken Circle",
+        "steam_appid": 1179620,
+        "required_age": 0,
+        "is_free": false,
+        "controller_support": "full",
+        "detailed_description": "<h2 class=\"bb_tag\" >A fun and vibrant trip about life, love, fulfillment and existentialism, where new powers come from new relationships.</h2><br>Meet fascinating characters on your quest to complete the broken Circle, and eventually pair with some! These partners bring their unique abilities to let you overcome new obstacles and keep discovering the world. They also bring their own personality to roll with...<br><br>In this 4-5 hours adventure, full of ups and downs, but always playful and rewarding, the Circle learns about itself and you, along with it.<br><br><strong>DEVELOPED BY Lovable Hat Cult</strong><br>“It’s a game about this little something that always seems to be missing…a better job, a nicer place to live, an ideal relationship…<br>We wanted to tell a story of self-discovery in a fun, universal and relatable way.<br>We probably also wanted to answer our own questions: would the Circle find what it was looking for? Or how would it all end?” - Andrea &amp; Patrick from the Copenhagen-based studio.<br><br><strong>PUBLISHED BY Nakana.io</strong><br>“We gather games that share a strong experience to remember. We hope you’ll enjoy the sweet and tasteful food for thought served by Journey of the Broken Circle!” - Mikaël Bourget, founder of the publishing label.",
+        "about_the_game": "<h2 class=\"bb_tag\" >A fun and vibrant trip about life, love, fulfillment and existentialism, where new powers come from new relationships.</h2><br>Meet fascinating characters on your quest to complete the broken Circle, and eventually pair with some! These partners bring their unique abilities to let you overcome new obstacles and keep discovering the world. They also bring their own personality to roll with...<br><br>In this 4-5 hours adventure, full of ups and downs, but always playful and rewarding, the Circle learns about itself and you, along with it.<br><br><strong>DEVELOPED BY Lovable Hat Cult</strong><br>“It’s a game about this little something that always seems to be missing…a better job, a nicer place to live, an ideal relationship…<br>We wanted to tell a story of self-discovery in a fun, universal and relatable way.<br>We probably also wanted to answer our own questions: would the Circle find what it was looking for? Or how would it all end?” - Andrea &amp; Patrick from the Copenhagen-based studio.<br><br><strong>PUBLISHED BY Nakana.io</strong><br>“We gather games that share a strong experience to remember. We hope you’ll enjoy the sweet and tasteful food for thought served by Journey of the Broken Circle!” - Mikaël Bourget, founder of the publishing label.",
+        "short_description": "A fun and vibrant trip about life, love, fulfillment and existentialism, where new powers come from new relationships.",
+        "supported_languages": "English, Danish, French",
+        "reviews": "“Its strong characters and effective story are enough to warm even the coldest of hearts”<br>Screen Rant<br><br>“Journey of the Broken Circle is a lovely, thought-provoking game that uses simplicity to explore the complexity of relationships.”<br>Pure Nintendo<br><br>“I cried while playing this game. It explained what I've been feeling recently, and helped me through them. I really felt as if I was going through everything with circle and connected with their character.”<br>Oddishanthony<br>",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179620/header.jpg?t=1610538563",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179620/capsule_231x87.jpg?t=1610538563",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1179620/capsule_184x69.jpg?t=1610538563",
+        "website": "http://journeycirclegame.com",
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7+ (64-bit)<br></li><li><strong>Processor:</strong> Intel i5 Quad-Core<br></li><li><strong>Memory:</strong> 500 MB RAM<br></li><li><strong>Storage:</strong> 1200 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Mac OS X 10.9+ (64 bit)<br></li><li><strong>Processor:</strong> Intel i5 Quad-Core<br></li><li><strong>Memory:</strong> 500 MB RAM<br></li><li><strong>Storage:</strong> 1200 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 999,
+          "final": 999,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$9.99"
+        },
+        "genres": [
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Sep 18, 2020"
+        }
+      }
+    }
+  }
+}

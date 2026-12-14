@@ -1,0 +1,57 @@
+{
+  "retrieved": "2026-12-14T06:26:44.959758+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=509130&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "509130": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "RC-AirSim - RC Model Airplane Flight Simulator",
+        "steam_appid": 509130,
+        "required_age": 0,
+        "is_free": false,
+        "controller_support": "full",
+        "detailed_description": "<strong>Learn to fly r/c model airplanes with this realistic flight simulator! </strong><br><br>RC-AirSim has been used successfully by many r/c pilots to learn how to fly a model airplane. RC-AirSim has more realistic flight dynamics and ground handling than most of the much more expensive r/c flight sims. RC-AirSim was one of the first big hits on Xbox Live Indie Games (XBLIG), where it held the #1 ranking position for many weeks.<h2 class=\"bb_tag\" >Features</h2><br><ul class=\"bb_ul\"><li> 9 model airplanes to fly including: F-15 Fighter Jet, WWI Biplane, Glider, Electric Parkflyer, Aerobatic Planes, and a Trainer. <br></li><li> Realistic r/c model airplane flight aerodynamics based on NASA flight simulation technology. <br></li><li> Fly with Mouse, Keyboard, or Game or USB Controller. <br></li><li> Powerful controller remapping and calibration feature so almost any controller is compatible.<br></li><li> Awesome crashes! Planes break apart in a realistic physics-based manner. <br></li><li> Accurate landings and ground handling. <br></li><li> 3 view options - R/C, Following (Chase cam), and Onboard camera (FPV). <br></li><li> 4 channel controls - aileron, elevator, rudder, throttle. <br></li><li> Optional on-screen Transmitter Sticks. <br></li><li> 3 control modes: Mode 2 (default), Mode 1, and 3 Channel. Customizable.<br></li><li> Field objects to avoid and fly behind. <br></li><li> Doppler-correct sound. <br></li><li> Get flying quickly! No slow, tedious menus or multiple load screens.</li></ul><br>RC-AirSim is a R/C Model Airplane Flight Simulator that excels where it matters most: realistic flight dynamics and aerodynamics! <br><br>Tired of &quot;simulators&quot; that feel unrealistic and fly like an arcade game? Try RC-AirSim! Experienced R/C pilots say that RC-AirSim feels and flies like an actual r/c model airplane! R/C pilots, don't let your skills get rusty when you are away from the flying field: practice with RC-AirSim. New to the hobby of r/c model airplanes? Learn on RC-AirSim first and make the maiden flight of your first r/c plane a successful one.<h2 class=\"bb_tag\" >R/C Aircraft</h2><br><ul class=\"bb_ul\"><li> F-15 Regal Eagle </li></ul>Large gas powered ducted fan military jet. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> WWI Flying Ace </li></ul>Electric scale biplane based on the historic World War I Fokker D.VII. Moving control surfaces and spinning prop. Comes with two paint schemes: Red/White or Blue/Green Lozenge. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Back 40 Trainer </li></ul>Classic 4 channel high-wing trainer with plenty of dihedral for beginners. Powered by a .40 size gas engine. <br><br><ul class=\"bb_ul\"><li> Slowmowatt </li></ul>Electric park flyer. Flies very slow so there is plenty of time to react. Easiest to fly! Perfect for beginners using the 3 Channel control scheme. 4 channel control available. <br><br><ul class=\"bb_ul\"><li> Double Helix </li></ul>Low wing electric sport plane. A great choice for beginning aerobatics. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Madster EDF </li></ul>Small sport scale electric ducted fan military jet. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Super Dee </li></ul>Large high wing tail-dragger aerobatic sport plane. Gas powered. Great for low inverted passes! 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Emerald Glider </li></ul>Classic 2-meter wingspan glider. 4 Channels - use the 'throttle' channel to adjust your drag. For rudder/elevator controls only (no ailerons), fly using 3 Channel control scheme.",
+        "about_the_game": "<strong>Learn to fly r/c model airplanes with this realistic flight simulator! </strong><br><br>RC-AirSim has been used successfully by many r/c pilots to learn how to fly a model airplane. RC-AirSim has more realistic flight dynamics and ground handling than most of the much more expensive r/c flight sims. RC-AirSim was one of the first big hits on Xbox Live Indie Games (XBLIG), where it held the #1 ranking position for many weeks.<h2 class=\"bb_tag\" >Features</h2><br><ul class=\"bb_ul\"><li> 9 model airplanes to fly including: F-15 Fighter Jet, WWI Biplane, Glider, Electric Parkflyer, Aerobatic Planes, and a Trainer. <br></li><li> Realistic r/c model airplane flight aerodynamics based on NASA flight simulation technology. <br></li><li> Fly with Mouse, Keyboard, or Game or USB Controller. <br></li><li> Powerful controller remapping and calibration feature so almost any controller is compatible.<br></li><li> Awesome crashes! Planes break apart in a realistic physics-based manner. <br></li><li> Accurate landings and ground handling. <br></li><li> 3 view options - R/C, Following (Chase cam), and Onboard camera (FPV). <br></li><li> 4 channel controls - aileron, elevator, rudder, throttle. <br></li><li> Optional on-screen Transmitter Sticks. <br></li><li> 3 control modes: Mode 2 (default), Mode 1, and 3 Channel. Customizable.<br></li><li> Field objects to avoid and fly behind. <br></li><li> Doppler-correct sound. <br></li><li> Get flying quickly! No slow, tedious menus or multiple load screens.</li></ul><br>RC-AirSim is a R/C Model Airplane Flight Simulator that excels where it matters most: realistic flight dynamics and aerodynamics! <br><br>Tired of &quot;simulators&quot; that feel unrealistic and fly like an arcade game? Try RC-AirSim! Experienced R/C pilots say that RC-AirSim feels and flies like an actual r/c model airplane! R/C pilots, don't let your skills get rusty when you are away from the flying field: practice with RC-AirSim. New to the hobby of r/c model airplanes? Learn on RC-AirSim first and make the maiden flight of your first r/c plane a successful one.<h2 class=\"bb_tag\" >R/C Aircraft</h2><br><ul class=\"bb_ul\"><li> F-15 Regal Eagle </li></ul>Large gas powered ducted fan military jet. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> WWI Flying Ace </li></ul>Electric scale biplane based on the historic World War I Fokker D.VII. Moving control surfaces and spinning prop. Comes with two paint schemes: Red/White or Blue/Green Lozenge. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Back 40 Trainer </li></ul>Classic 4 channel high-wing trainer with plenty of dihedral for beginners. Powered by a .40 size gas engine. <br><br><ul class=\"bb_ul\"><li> Slowmowatt </li></ul>Electric park flyer. Flies very slow so there is plenty of time to react. Easiest to fly! Perfect for beginners using the 3 Channel control scheme. 4 channel control available. <br><br><ul class=\"bb_ul\"><li> Double Helix </li></ul>Low wing electric sport plane. A great choice for beginning aerobatics. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Madster EDF </li></ul>Small sport scale electric ducted fan military jet. 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Super Dee </li></ul>Large high wing tail-dragger aerobatic sport plane. Gas powered. Great for low inverted passes! 4 Channel control. <br><br><ul class=\"bb_ul\"><li> Emerald Glider </li></ul>Classic 2-meter wingspan glider. 4 Channels - use the 'throttle' channel to adjust your drag. For rudder/elevator controls only (no ailerons), fly using 3 Channel control scheme.",
+        "short_description": "Learn to fly r/c model airplanes with this realistic flight simulator! RC-AirSim has been used successfully by many r/c pilots to learn how to fly a model airplane. RC-AirSim has more realistic flight dynamics and ground handling than most of the much more expensive r/c airplane flight sims.",
+        "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509130/header.jpg?t=1488252836",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509130/capsule_231x87.jpg?t=1488252836",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/509130/capsule_184x69.jpg?t=1488252836",
+        "website": "http://rc-airsim.com",
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Microsoft Windows 7 / 8 / 10<br></li><li><strong>Processor:</strong> Intel Core i3<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> integrated Intel HD Graphics<br></li><li><strong>DirectX:</strong> Version 9.0c<br></li><li><strong>Storage:</strong> 200 MB available space</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "legal_notice": "Copyright 2017 Fabricated Reality Software",
+        "price_overview": {
+          "currency": "USD",
+          "initial": 699,
+          "final": 699,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$6.99"
+        },
+        "genres": [
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "9",
+            "description": "Racing"
+          },
+          {
+            "id": "28",
+            "description": "Simulation"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Feb 27, 2017"
+        }
+      }
+    }
+  }
+}

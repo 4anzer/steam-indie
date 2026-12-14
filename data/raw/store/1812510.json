@@ -1,0 +1,56 @@
+{
+  "retrieved": "2026-12-14T06:26:22.364285+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=1812510&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "1812510": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "The Meat Factory",
+        "steam_appid": 1812510,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" ><strong><i><u>Content</u></i></strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A grating story about a horrific place set after a devastating event that puts a strain on food and the like.</p></li><li><p class=\"bb_paragraph\" >An alternate story ending... If you can find it.</p></li><li><p class=\"bb_paragraph\" >Exploration through an aesthetically gritty, rough, and retro style game.</p></li><li><p class=\"bb_paragraph\" >Extra story and lore to be discovered through notes, and computers.</p></li><li><p class=\"bb_paragraph\" >Interesting puzzles to solve.</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >Taken from your home in the middle of the night, you are one of the unlucky ones to be picked to aid in the food shortage. You know nothing about The Meat Factory or why you are there, but it can't be good.</p><p class=\"bb_paragraph\" >You are no fighter; you'll have to use stealth and/or wits to get your way through tough situations.</p><p class=\"bb_paragraph\" ><strong><i><u>This game contains dark and occasionally unpleasant story moments.</u></i></strong></p><p class=\"bb_paragraph\" ></p>",
+        "about_the_game": "<p class=\"bb_paragraph\" ><strong><i><u>Content</u></i></strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >A grating story about a horrific place set after a devastating event that puts a strain on food and the like.</p></li><li><p class=\"bb_paragraph\" >An alternate story ending... If you can find it.</p></li><li><p class=\"bb_paragraph\" >Exploration through an aesthetically gritty, rough, and retro style game.</p></li><li><p class=\"bb_paragraph\" >Extra story and lore to be discovered through notes, and computers.</p></li><li><p class=\"bb_paragraph\" >Interesting puzzles to solve.</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >Taken from your home in the middle of the night, you are one of the unlucky ones to be picked to aid in the food shortage. You know nothing about The Meat Factory or why you are there, but it can't be good.</p><p class=\"bb_paragraph\" >You are no fighter; you'll have to use stealth and/or wits to get your way through tough situations.</p><p class=\"bb_paragraph\" ><strong><i><u>This game contains dark and occasionally unpleasant story moments.</u></i></strong></p><p class=\"bb_paragraph\" ></p>",
+        "short_description": "The world has gone to ruin, communities slowly dwindle, and food is scarce. Folks have heard rumors of an operation on the rise to solve the food shortage... but at what cost?",
+        "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812510/bb014dcc9347500d430200f1c2e20410b7332814/header.jpg?t=1783936679",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812510/7c583e6b20b9b35119ff42fae58bc5130a1141f6/capsule_231x87.jpg?t=1783936679",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1812510/7c583e6b20b9b35119ff42fae58bc5130a1141f6/capsule_184x69.jpg?t=1783936679",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7/8/10 (64-bit versions)<br></li><li><strong>Processor:</strong> Intel Core i5-2400 / AMD FX-6300<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> GTX 670 2gb / AMD R9 280<br></li><li><strong>Storage:</strong> 5 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7/8/10 (64-bit versions)<br></li><li><strong>Processor:</strong> Intel Core i7-7700k / AMD FX-8350<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 970 4gb / AMD Radeon R9 290 4gb<br></li><li><strong>Storage:</strong> 5 GB available space</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "price_overview": {
+          "currency": "USD",
+          "initial": 499,
+          "final": 499,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$4.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Jul 13, 2026"
+        }
+      }
+    }
+  }
+}

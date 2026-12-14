@@ -1,0 +1,57 @@
+{
+  "retrieved": "2026-12-14T06:26:24.870884+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=3030360&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "3030360": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Puppet Team",
+        "steam_appid": 3030360,
+        "required_age": 0,
+        "is_free": false,
+        "controller_support": "full",
+        "detailed_description": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/extras/517b2ab979a659b6e6578e13d9c3d000.avif?t=1784034776\" width=690 height=196 /></span></p><p class=\"bb_paragraph\" >In Puppet Team you and your friend will control a single puppet together, if you get along you'll reach your princess, if you don't you'll laugh a lot! You can play with your friends or compete with other teams to reach the princess</p><p class=\"bb_paragraph\" >No leveling or character customisation here, just pure co-op fun. Whether you're laughing at a failed attempt or celebrating a hard-earned victory, every moment is unforgettable.</p><p class=\"bb_paragraph\" >The game begins with you and your friend waking up in a mysterious and colourful world full of moving platforms, collapsing bridges and swirling hazards. The environment is both bizarre and dangerous and invites you to step out of your comfort zone and master the art of co-ordination. The goal? To get your clumsy puppet to the castle and reunite with the girl who awaits you at the end of this hilarious but emotionally charged mission.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/extras/9e5b517b321b4237f31b7efb8980c4fc.avif?t=1784034776\" width=690 height=196 /></span></p><p class=\"bb_paragraph\" ><strong>What to watch:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Teamwork |</strong> Control the different parts of the puppet and move in harmony with your partner. Adjust your steps, jumps and grabs well, or you could have a disaster!</p></li><li><p class=\"bb_paragraph\" ><strong>Unlimited Fun</strong> <strong>|</strong> One map, but countless surprises inside! Falling bridges, swinging hammers, timed traps... Everything is here to challenge your reflexes and teamwork!</p></li><li><p class=\"bb_paragraph\" ><strong>Active Obstacles</strong> <strong>|</strong> Bridges collapse, platforms rotate, some gaps seem impossible! But don't panic, anything is possible if you make the right move at the right time!</p></li><li><p class=\"bb_paragraph\" ><strong>Live World</strong> | A map full of colorful environments, funny physics and surprises! A world that will make you say &quot;What the hell was that?!&quot; at every step!</p></li></ul><p class=\"bb_paragraph\" ><strong>It's time to challenge other teams with teamwork and a little laughter!</strong></p><p class=\"bb_paragraph\" >Grab your partner, find harmony and take your puppet to the finals! Prove that you are the most harmonious team in this game full of laughter, fun and unforgettable moments!</p>",
+        "about_the_game": "<p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/extras/517b2ab979a659b6e6578e13d9c3d000.avif?t=1784034776\" width=690 height=196 /></span></p><p class=\"bb_paragraph\" >In Puppet Team you and your friend will control a single puppet together, if you get along you'll reach your princess, if you don't you'll laugh a lot! You can play with your friends or compete with other teams to reach the princess</p><p class=\"bb_paragraph\" >No leveling or character customisation here, just pure co-op fun. Whether you're laughing at a failed attempt or celebrating a hard-earned victory, every moment is unforgettable.</p><p class=\"bb_paragraph\" >The game begins with you and your friend waking up in a mysterious and colourful world full of moving platforms, collapsing bridges and swirling hazards. The environment is both bizarre and dangerous and invites you to step out of your comfort zone and master the art of co-ordination. The goal? To get your clumsy puppet to the castle and reunite with the girl who awaits you at the end of this hilarious but emotionally charged mission.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/extras/9e5b517b321b4237f31b7efb8980c4fc.avif?t=1784034776\" width=690 height=196 /></span></p><p class=\"bb_paragraph\" ><strong>What to watch:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Teamwork |</strong> Control the different parts of the puppet and move in harmony with your partner. Adjust your steps, jumps and grabs well, or you could have a disaster!</p></li><li><p class=\"bb_paragraph\" ><strong>Unlimited Fun</strong> <strong>|</strong> One map, but countless surprises inside! Falling bridges, swinging hammers, timed traps... Everything is here to challenge your reflexes and teamwork!</p></li><li><p class=\"bb_paragraph\" ><strong>Active Obstacles</strong> <strong>|</strong> Bridges collapse, platforms rotate, some gaps seem impossible! But don't panic, anything is possible if you make the right move at the right time!</p></li><li><p class=\"bb_paragraph\" ><strong>Live World</strong> | A map full of colorful environments, funny physics and surprises! A world that will make you say &quot;What the hell was that?!&quot; at every step!</p></li></ul><p class=\"bb_paragraph\" ><strong>It's time to challenge other teams with teamwork and a little laughter!</strong></p><p class=\"bb_paragraph\" >Grab your partner, find harmony and take your puppet to the finals! Prove that you are the most harmonious team in this game full of laughter, fun and unforgettable moments!</p>",
+        "short_description": "Try to control one person with 2 people! Take the reins with your friends as you try to complete challenging and hilarious missions in this fun cooperative game of teamwork, chaos and comedy!",
+        "supported_languages": "English, Turkish, French, Italian, German, Spanish - Spain, Simplified Chinese, Danish, Japanese, Korean, Hungarian, Norwegian, Portuguese - Portugal, Romanian, Swedish",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/cb9587bb7e3b9680670db93f39d5e11521f06c7b/header.jpg?t=1784034776",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/780dc181fdd5b3e5bc3ca1bc21873ba035e95273/capsule_231x87.jpg?t=1784034776",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3030360/780dc181fdd5b3e5bc3ca1bc21873ba035e95273/capsule_184x69.jpg?t=1784034776",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 8/10/11 (64-Bit)<br></li><li><strong>Processor:</strong> Intel i3-4170 @ 3.7Ghz OR Intel i5 750 @ 2.67Ghz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVidia 650TI OR AMD R7 250x<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 8/10/11 (64-Bit)<br></li><li><strong>Processor:</strong> Intel i5 750 @ 2.67Ghz or higher<br></li><li><strong>Memory:</strong> 16 MB RAM<br></li><li><strong>Graphics:</strong> NVidia GTX 970 OR NVidia GTX 1060 3GB OR AMD R9 290x OR AMD RX 470<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "price_overview": {
+          "currency": "USD",
+          "initial": 499,
+          "final": 499,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$4.99"
+        },
+        "genres": [
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "28",
+            "description": "Simulation"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "May 6, 2025"
+        }
+      }
+    }
+  }
+}

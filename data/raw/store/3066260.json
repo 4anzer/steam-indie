@@ -1,0 +1,70 @@
+{
+  "retrieved": "2026-12-14T06:26:09.847134+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=3066260&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "3066260": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Hand Simulator: Shooter",
+        "steam_appid": 3066260,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" ><strong>Hand Simulator Shooter</strong> — a dynamic shooter inspired by the best games in the genre, where your hands become the ultimate tools for survival and mastery. The challenges you face will make every victory even more rewarding and every defeat a valuable lesson.</p><p class=\"bb_paragraph\" >You play in a &quot;team vs. team&quot; format, with matches starting from two players (or more, depending on the server settings). Your mission: grab a weapon at the spawn point, load it (try not to drop it), and take out the enemies. But remember: teammates are sacred — friendly fire might leave your team with nothing but moral support. If you're playing as a terrorist, you get an additional objective: planting the bomb. Be quick, though — the enemy won't wait, and the explosion might be the only thing left of your plans!</p>",
+        "about_the_game": "<p class=\"bb_paragraph\" ><strong>Hand Simulator Shooter</strong> — a dynamic shooter inspired by the best games in the genre, where your hands become the ultimate tools for survival and mastery. The challenges you face will make every victory even more rewarding and every defeat a valuable lesson.</p><p class=\"bb_paragraph\" >You play in a &quot;team vs. team&quot; format, with matches starting from two players (or more, depending on the server settings). Your mission: grab a weapon at the spawn point, load it (try not to drop it), and take out the enemies. But remember: teammates are sacred — friendly fire might leave your team with nothing but moral support. If you're playing as a terrorist, you get an additional objective: planting the bomb. Be quick, though — the enemy won't wait, and the explosion might be the only thing left of your plans!</p>",
+        "short_description": "Hand Simulator Shooter — a true contender for the shooter throne, inspired by iconic games of the genre. Take control of your hands to survive and dominate in physically realistic shootouts. Experience unique gameplay where every move matters, and become the master of the new king of shooters.",
+        "supported_languages": "English<strong>*</strong>, Russian<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066260/header.jpg?t=1739298495",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066260/15d59bcf28551a0ee17b6e71fe8823ad3d67a1a4/capsule_231x87.jpg?t=1739298495",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3066260/15d59bcf28551a0ee17b6e71fe8823ad3d67a1a4/capsule_184x69.jpg?t=1739298495",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> 64-bit Windows 8.1, Windows 10<br></li><li><strong>Processor:</strong> Intel Core i3-4340 / AMD FX-6300<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 960 2GB orAMD Radeon R7 370 2GB<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64-bit Windows 10<br></li><li><strong>Processor:</strong> Intel Core i5-6600K / AMD Ryzen 5 1600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> Nvidia GTX 1060 or AMD Radeon 570 with at least 6GB of VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 299,
+          "final": 299,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$2.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "29",
+            "description": "Massively Multiplayer"
+          },
+          {
+            "id": "28",
+            "description": "Simulation"
+          },
+          {
+            "id": "70",
+            "description": "Early Access"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Feb 11, 2025"
+        }
+      }
+    }
+  }
+}

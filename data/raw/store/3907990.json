@@ -1,0 +1,55 @@
+{
+  "retrieved": "2026-12-14T06:27:22.446162+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=3907990&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "3907990": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Silktrails 2: Cats in the grove ",
+        "steam_appid": 3907990,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" >Return to the Grove in<strong> Silktrails 2: Cats in the Grove </strong>– a cozy, hand-drawn adventure set in the charming solarpunk world of <i>Silkgrove</i>.</p><h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>10 Hand-Drawn Levels</strong> – Explore cozy, illustrated spaces, each with its own mood and hidden details.</p></li><li><p class=\"bb_paragraph\" ><strong>1000+ Hidden Cats &amp; Side Quests</strong> – Search every corner to find mischievous cats and small surprises.</p></li><li><p class=\"bb_paragraph\" ><strong>Light Competitive Play (PvP)</strong> – Replay levels, improve your score, and compare with others.</p></li><li><p class=\"bb_paragraph\" ><strong>Leaderboards</strong> – See how you stack up against players worldwide.</p></li><li><p class=\"bb_paragraph\" ><strong>Fully Hand-Animated</strong> – Every level and cat is lovingly hand-animated.</p></li><li><p class=\"bb_paragraph\" ><strong>Set in the Silkgrove Universe</strong> – A smaller, playful story from the world of <i>Silkgrove</i>.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Relaxing &amp; Low-Pressure</strong> – Designed for cat lovers and fans of calm, cozy exploration.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7e3eec3fac5963e7970cd2fe731a3a08.poster.avif?t=1772432802\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7e3eec3fac5963e7970cd2fe731a3a08.webm?t=1772432802\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7e3eec3fac5963e7970cd2fe731a3a08.mp4?t=1772432802\" type=\"video/mp4\"></video></span><strong>Side Quests</strong><br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7ba122f2fc0a5167ea7d25461ae20d51.poster.avif?t=1772432802\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7ba122f2fc0a5167ea7d25461ae20d51.webm?t=1772432802\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7ba122f2fc0a5167ea7d25461ae20d51.mp4?t=1772432802\" type=\"video/mp4\"></video></span></p></li></ul>",
+        "about_the_game": "<p class=\"bb_paragraph\" >Return to the Grove in<strong> Silktrails 2: Cats in the Grove </strong>– a cozy, hand-drawn adventure set in the charming solarpunk world of <i>Silkgrove</i>.</p><h2 class=\"bb_tag\" >Features:</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>10 Hand-Drawn Levels</strong> – Explore cozy, illustrated spaces, each with its own mood and hidden details.</p></li><li><p class=\"bb_paragraph\" ><strong>1000+ Hidden Cats &amp; Side Quests</strong> – Search every corner to find mischievous cats and small surprises.</p></li><li><p class=\"bb_paragraph\" ><strong>Light Competitive Play (PvP)</strong> – Replay levels, improve your score, and compare with others.</p></li><li><p class=\"bb_paragraph\" ><strong>Leaderboards</strong> – See how you stack up against players worldwide.</p></li><li><p class=\"bb_paragraph\" ><strong>Fully Hand-Animated</strong> – Every level and cat is lovingly hand-animated.</p></li><li><p class=\"bb_paragraph\" ><strong>Set in the Silkgrove Universe</strong> – A smaller, playful story from the world of <i>Silkgrove</i>.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Relaxing &amp; Low-Pressure</strong> – Designed for cat lovers and fans of calm, cozy exploration.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7e3eec3fac5963e7970cd2fe731a3a08.poster.avif?t=1772432802\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7e3eec3fac5963e7970cd2fe731a3a08.webm?t=1772432802\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7e3eec3fac5963e7970cd2fe731a3a08.mp4?t=1772432802\" type=\"video/mp4\"></video></span><strong>Side Quests</strong><br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7ba122f2fc0a5167ea7d25461ae20d51.poster.avif?t=1772432802\" width=800 height=450 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7ba122f2fc0a5167ea7d25461ae20d51.webm?t=1772432802\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/extras/7ba122f2fc0a5167ea7d25461ae20d51.mp4?t=1772432802\" type=\"video/mp4\"></video></span></p></li></ul>",
+        "short_description": "Silktrails: Cats in the Grove 2 is a cozy, hand-drawn adventure where you explore 10 peaceful levels and find over 1,000 hidden cats. Set in the charming world of Silkgrove, it's perfect for anyone who loves relaxing games and cute cats. Play solo, or try PvP for a bit of extra fun.",
+        "supported_languages": "English<strong>*</strong>, French, Italian, German, Spanish - Spain, Japanese, Korean, Polish, Portuguese - Portugal, Russian, Simplified Chinese, Spanish - Latin America, Turkish, Ukrainian<br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/072cbb6e3ba0f79d8af673e4afb6337616fda015/header.jpg?t=1772432802",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/c395a3706969c2cdb02f6bbdd5b77a16b77a874f/capsule_231x87.jpg?t=1772432802",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3907990/c395a3706969c2cdb02f6bbdd5b77a16b77a874f/capsule_184x69.jpg?t=1772432802",
+        "website": "https://www.gallicentertainment.com/",
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 or higher<br></li><li><strong>Processor:</strong>  Requires a 64-bit processor and operating system<br></li><li><strong>Graphics:</strong> GTX 1050 or equivalent<br></li><li><strong>Sound Card:</strong> on its way!</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "price_overview": {
+          "currency": "USD",
+          "initial": 299,
+          "final": 149,
+          "discount_percent": 50,
+          "initial_formatted": "$2.99",
+          "final_formatted": "$1.49"
+        },
+        "genres": [
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Jan 29, 2026"
+        }
+      }
+    }
+  }
+}

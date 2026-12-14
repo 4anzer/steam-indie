@@ -1,0 +1,54 @@
+{
+  "retrieved": "2026-12-14T06:26:42.423610+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=4700970&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "4700970": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Fortuna",
+        "steam_appid": 4700970,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" ><strong>Daifugo x Roguelite! Strategic HP-based Card Battle</strong></p><p class=\"bb_paragraph\" >This is a competitive card game that combines the familiar rules of the classic card game &quot;Daifugo&quot; with roguelite progression elements.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>【Key Game Systems】</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Thrilling Damage Calculation:</strong> When you cannot play a card (pass), you take direct damage to your HP. The damage is calculated as: [Total value of cards on the field] x [Multiplier].</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Post-Victory Shop Phase:</strong> After winning a battle, you will move to the shop.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Deck Customization:</strong> Build your deck by obtaining special cards and additional cards.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Build a deck that suits your style and defeat your enemies!<br><br>[About Online Multiplayer] </p><p class=\"bb_paragraph\" >This game supports online multiplayer for two players. You can easily play with friends by following the steps below.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Host: Go to Multiplayer, create a lobby, and share the generated “Lobby ID” with your opponent.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Guest: Go to Multiplayer, enter the shared ID, and join to access the specific lobby. </p></li></ul><p class=\"bb_paragraph\" >*An internet connection is required to play.</p><p class=\"bb_paragraph\" >*Please note that the random matchmaking feature with players worldwide is not currently available, so you can only play against friends.</p>",
+        "about_the_game": "<p class=\"bb_paragraph\" ><strong>Daifugo x Roguelite! Strategic HP-based Card Battle</strong></p><p class=\"bb_paragraph\" >This is a competitive card game that combines the familiar rules of the classic card game &quot;Daifugo&quot; with roguelite progression elements.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>【Key Game Systems】</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Thrilling Damage Calculation:</strong> When you cannot play a card (pass), you take direct damage to your HP. The damage is calculated as: [Total value of cards on the field] x [Multiplier].</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Post-Victory Shop Phase:</strong> After winning a battle, you will move to the shop.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Deck Customization:</strong> Build your deck by obtaining special cards and additional cards.</p></li></ul><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >Build a deck that suits your style and defeat your enemies!<br><br>[About Online Multiplayer] </p><p class=\"bb_paragraph\" >This game supports online multiplayer for two players. You can easily play with friends by following the steps below.</p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Host: Go to Multiplayer, create a lobby, and share the generated “Lobby ID” with your opponent.</p></li></ul><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Guest: Go to Multiplayer, enter the shared ID, and join to access the specific lobby. </p></li></ul><p class=\"bb_paragraph\" >*An internet connection is required to play.</p><p class=\"bb_paragraph\" >*Please note that the random matchmaking feature with players worldwide is not currently available, so you can only play against friends.</p>",
+        "short_description": "A roguelite deck-builder based on &quot;Daifugo&quot;. If you can't play a card, you take damage: (Field Total) x (Multiplier). Use battle rewards to customize your deck and special cards in the shop. Strategize and upgrade to defeat even stronger enemies!",
+        "supported_languages": "Japanese",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700970/17357c7133e4cacb17dd6091af5df27c9bb181ca/header.jpg?t=1779966203",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700970/964b928dd93eeb725ad68ae47684a8a279fb2805/capsule_231x87.jpg?t=1779966203",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4700970/964b928dd93eeb725ad68ae47684a8a279fb2805/capsule_184x69.jpg?t=1779966203",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7, 8, 10, 11 x64<br></li><li><strong>Processor:</strong>  Intel Core i3<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>Graphics:</strong> OpenGL 2.1 compatible graphics card, integrated graphics<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 500 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 299,
+          "final": 299,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$2.99"
+        },
+        "genres": [
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "May 28, 2026"
+        }
+      }
+    }
+  }
+}

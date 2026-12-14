@@ -1,0 +1,65 @@
+{
+  "retrieved": "2026-12-14T06:26:54.865191+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=941480&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "941480": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Giraffe Town",
+        "steam_appid": 941480,
+        "required_age": 0,
+        "is_free": false,
+        "controller_support": "full",
+        "detailed_description": "Take control of a giraffe who has had enough of being held back in life<br>by his weird feet as you slide your way through the town in a courageous<br>pursuit of love.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/1eefbabd78b3f538c7709fdc1fb60029.avif?t=1790989842\" width=616 height=270 /></span><h2 class=\"bb_tag\" ><strong>Experience:</strong></h2><ul class=\"bb_ul\"><li>Motivation<br></li><li>Determination<br></li><li>Dedication<br></li><li>Devastation<br></li><li>Frustration<br></li><li>Elimination</li></ul><br>Welcome to <strong>Giraffe Town...</strong><br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/ea883bed2b9f466f57ea07a9c8a6e960.avif?t=1790989842\" width=616 height=270 /></span><br><br>Created entirely by Samer Khatib, Giraffe Town aims to deliver a unique, one-of-a-kind, memorable indie game experience presented with an eye-catching visual style, lovely sounds, and a beautiful story.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/8345bbfee809333579af78cc8d1b66ff.avif?t=1790989842\" width=616 height=270 /></span><h2 class=\"bb_tag\" >Developer note:</h2>Putting my egotistical persona aside, I would like to say a few more things since I am fortunate enough for having the opportunity of publishing my second game here on Steam. This isn't relevant to the game page but, I would just like to say that this is a very special game that comes from a place of true passion, respect and a love for the art form that is video games. After releasing my first game on here in 2016, I decided to take a step back for a bit to learn more and really improve upon my skill sets to become the best game developer that I could be. Games should have a certain level of polish and quality to them and I now understand the importance of that. Because just like grandma's cookies, games should be made with love and care. Nobody wants to eat sloppily made, poorly put together rushed out cookies. My experience developing this game over the course of nearly 2 years has taught me a lot and I feel that I have greatly matured as a video game developer and artist. To me, Giraffe Town is much more than another one of my silly ideas. It is a personal love letter expressing how I feel about indie games and what indie games are to me. And that is crazy, over-the-top, extremly ridiculous and very ambitious ideas that would never be accepted or created by most mainstream triple-A developers. This is where indie devs come in. Thanks for stopping by and here's to independent artist everywhere! I look forward to bringing more of my ideas to life in the future. Enjoy!<br><br><br>-Samer Khatib (Snowconesolid)<br>(Greatest independent game developer of all time and space)<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/bbe742cf0fe9780372887c5cb927aa4b.avif?t=1790989842\" width=616 height=200 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/3cee0129445b35a2d5a6c7ac8cf6f7b8.avif?t=1790989842\" width=478 height=268 /></span>",
+        "about_the_game": "Take control of a giraffe who has had enough of being held back in life<br>by his weird feet as you slide your way through the town in a courageous<br>pursuit of love.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/1eefbabd78b3f538c7709fdc1fb60029.avif?t=1790989842\" width=616 height=270 /></span><h2 class=\"bb_tag\" ><strong>Experience:</strong></h2><ul class=\"bb_ul\"><li>Motivation<br></li><li>Determination<br></li><li>Dedication<br></li><li>Devastation<br></li><li>Frustration<br></li><li>Elimination</li></ul><br>Welcome to <strong>Giraffe Town...</strong><br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/ea883bed2b9f466f57ea07a9c8a6e960.avif?t=1790989842\" width=616 height=270 /></span><br><br>Created entirely by Samer Khatib, Giraffe Town aims to deliver a unique, one-of-a-kind, memorable indie game experience presented with an eye-catching visual style, lovely sounds, and a beautiful story.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/8345bbfee809333579af78cc8d1b66ff.avif?t=1790989842\" width=616 height=270 /></span><h2 class=\"bb_tag\" >Developer note:</h2>Putting my egotistical persona aside, I would like to say a few more things since I am fortunate enough for having the opportunity of publishing my second game here on Steam. This isn't relevant to the game page but, I would just like to say that this is a very special game that comes from a place of true passion, respect and a love for the art form that is video games. After releasing my first game on here in 2016, I decided to take a step back for a bit to learn more and really improve upon my skill sets to become the best game developer that I could be. Games should have a certain level of polish and quality to them and I now understand the importance of that. Because just like grandma's cookies, games should be made with love and care. Nobody wants to eat sloppily made, poorly put together rushed out cookies. My experience developing this game over the course of nearly 2 years has taught me a lot and I feel that I have greatly matured as a video game developer and artist. To me, Giraffe Town is much more than another one of my silly ideas. It is a personal love letter expressing how I feel about indie games and what indie games are to me. And that is crazy, over-the-top, extremly ridiculous and very ambitious ideas that would never be accepted or created by most mainstream triple-A developers. This is where indie devs come in. Thanks for stopping by and here's to independent artist everywhere! I look forward to bringing more of my ideas to life in the future. Enjoy!<br><br><br>-Samer Khatib (Snowconesolid)<br>(Greatest independent game developer of all time and space)<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/bbe742cf0fe9780372887c5cb927aa4b.avif?t=1790989842\" width=616 height=200 /></span><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/extras/3cee0129445b35a2d5a6c7ac8cf6f7b8.avif?t=1790989842\" width=478 height=268 /></span>",
+        "short_description": "A giraffe born with slippery feet sets out to find love...",
+        "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "reviews": "“After creating this, I realized that I am the greatest independent game developer of all time and space!”<br>100/10 – Samer Khatib (Snowconesolid)<br>",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/header.jpg?t=1790989842",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/capsule_231x87.jpg?t=1790989842",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/941480/capsule_184x69.jpg?t=1790989842",
+        "website": "https://snowconesolidproductions.com/giraffetown/",
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7/8/10 (64-bit OS required)<br></li><li><strong>Processor:</strong> 2.5 GHz processor<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Graphics card with DX10 (shader model 4.0) capabilities.<br></li><li><strong>DirectX:</strong> Version 10<br></li><li><strong>Storage:</strong> 1 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS *:</strong> Windows 7/8/10 (64-bit OS required)<br></li><li><strong>Processor:</strong> 3.0 GHz processor<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Graphics card with DX10 (shader model 4.0) capabilities.<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 1 GB available space</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "legal_notice": "– Giraffe Town –<br />\r\nA Samer Khatib Game<br />\r\nSnowconesolid Productions<br />\r\nSamer Khatib (Snowconesolid Productions) LLC ©2018",
+        "price_overview": {
+          "currency": "USD",
+          "initial": 799,
+          "final": 799,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$7.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Oct 2, 2018"
+        }
+      }
+    }
+  }
+}

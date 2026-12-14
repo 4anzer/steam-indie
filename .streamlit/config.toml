@@ -1,0 +1,17 @@
+[server]
+headless = true
+address = "127.0.0.1"
+[browser]
+gatherUsageStats = false
+[theme]
+primaryColor = "#0F9688"
+baseRadius = "large"
+showWidgetBorder = true
+[theme.light]
+backgroundColor = "#FAFBFC"
+secondaryBackgroundColor = "#EBF1F4"
+textColor = "#122F3B"
+[theme.dark]
+backgroundColor = "#0B1721"
+secondaryBackgroundColor = "#122633"
+textColor = "#E5F1F5"

@@ -1,0 +1,55 @@
+{
+  "retrieved": "2026-12-14T06:26:27.396343+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=3656230&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "3656230": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Aces of Avalon",
+        "steam_appid": 3656230,
+        "required_age": 0,
+        "is_free": true,
+        "detailed_description": "<h2 class=\"bb_tag\" style=\"text-align: center\"><strong>Soar into the Skies of 2334 – Defend Earth from Alien Invasion!</strong></h2><p class=\"bb_paragraph\" >In the year 2334, humanity faces its darkest hour: a ruthless alien armada descends upon Earth, threatening total annihilation. As an elite ace pilot, take command of cutting-edge fighter jets and engage in heart-pounding aerial combat across neon-lit megacities</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Intense Dogfights: Master high-speed maneuvers, unleash devastating missiles, and outfly enemy swarms in adrenaline-fueled battles.</p></li><li><p class=\"bb_paragraph\" >PvP or Local Co-op: Fly through captivating battles or team up with one or more friends in local network to double your firepower!</p></li><li><p class=\"bb_paragraph\" >Upgrade &amp; Customize: Rack up credits from every victory to unlock powerful new equipment – boost your jet with advanced weapons, shields, thrusters, and more to dominate the skies.</p></li><li><p class=\"bb_paragraph\" >Epic Sci-Fi Atmosphere: Immersive 3D worlds, pulse-pounding soundtrack, and cinematic visuals powered by Unity 6.</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >Whether you're a lone wolf ace or prefer co-op chaos, Aces of Avalon delivers fast-paced, accessible flight combat that's perfect for short bursts or marathon sessions. Grab your flight stick (or gamepad), accumulate those credits, and become the hero Earth needs!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656230/extras/c2ae604a58f4cbafc22076fad2ccfc33.avif?t=1782312304\" width=1560 height=429 /></span></p>",
+        "about_the_game": "<h2 class=\"bb_tag\" style=\"text-align: center\"><strong>Soar into the Skies of 2334 – Defend Earth from Alien Invasion!</strong></h2><p class=\"bb_paragraph\" >In the year 2334, humanity faces its darkest hour: a ruthless alien armada descends upon Earth, threatening total annihilation. As an elite ace pilot, take command of cutting-edge fighter jets and engage in heart-pounding aerial combat across neon-lit megacities</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ><strong>Key Features:</strong></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Intense Dogfights: Master high-speed maneuvers, unleash devastating missiles, and outfly enemy swarms in adrenaline-fueled battles.</p></li><li><p class=\"bb_paragraph\" >PvP or Local Co-op: Fly through captivating battles or team up with one or more friends in local network to double your firepower!</p></li><li><p class=\"bb_paragraph\" >Upgrade &amp; Customize: Rack up credits from every victory to unlock powerful new equipment – boost your jet with advanced weapons, shields, thrusters, and more to dominate the skies.</p></li><li><p class=\"bb_paragraph\" >Epic Sci-Fi Atmosphere: Immersive 3D worlds, pulse-pounding soundtrack, and cinematic visuals powered by Unity 6.</p><p class=\"bb_paragraph\" ></p></li></ul><p class=\"bb_paragraph\" >Whether you're a lone wolf ace or prefer co-op chaos, Aces of Avalon delivers fast-paced, accessible flight combat that's perfect for short bursts or marathon sessions. Grab your flight stick (or gamepad), accumulate those credits, and become the hero Earth needs!</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656230/extras/c2ae604a58f4cbafc22076fad2ccfc33.avif?t=1782312304\" width=1560 height=429 /></span></p>",
+        "short_description": "Soar into 2334! Pilot cutting-edge jets in intense aerial dogfights against alien invaders. Upgrade your fighter with credits to dominate the skies.",
+        "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656230/9999096066b236a269492431267b4c00078a01c4/header.jpg?t=1782312304",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656230/58b5b1d3f722525140ac3998473c4afe374a9769/capsule_231x87.jpg?t=1782312304",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3656230/58b5b1d3f722525140ac3998473c4afe374a9769/capsule_184x69.jpg?t=1782312304",
+        "website": "https://3dweb.ch",
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong>  Windows 10 version 21H1 or later<br></li><li><strong>Processor:</strong> Intel Core i3-10100 / AMD Ryzen 3 3100<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1050 / AMD RX 550 (2 Go VRAM, DX11+)<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible sound card</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong>  Windows 10 / 11 64-bit<br></li><li><strong>Processor:</strong>  Intel Core i5-11400 / AMD Ryzen 5 5600<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA RTX 2060 / GTX 1660 Super / AMD RX 6600 (6 Go+ VRAM)<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible sound card</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 22.04 ou 24.04 LTS <br></li><li><strong>Processor:</strong> Intel Core i3-10100 / AMD Ryzen 3 3100 <br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GTX 1050 Ti / AMD RX 560<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Sound Card:</strong> Any Linux-compatible sound device</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong>  Ubuntu 24.04 LTS<br></li><li><strong>Processor:</strong>  Intel Core i5-11400 / AMD Ryzen 5 5600<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA RTX 2060 / GTX 1660 Super / AMD RX 6600 (6 Go+ VRAM)<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Sound Card:</strong> Any Linux-compatible sound device</li></ul>"
+        },
+        "legal_notice": "An original production by Adrien Maxime Jeanneret",
+        "genres": [
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "28",
+            "description": "Simulation"
+          },
+          {
+            "id": "37",
+            "description": "Free To Play"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Jun 24, 2026"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "retrieved": "2026-12-14T06:26:12.531437+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=4448650&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "4448650": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Proto Zero",
+        "steam_appid": 4448650,
+        "required_age": "13",
+        "is_free": false,
+        "controller_support": "full",
+        "detailed_description": "<h2 class=\"bb_tag\" >Story</h2><p class=\"bb_paragraph\" >Proto Zero is a 3d action game set in the far future inhabited by hostile enemies known as AUTOs in an automated megastructure. Our protagonist wakes up from a cyber container, keeping him alive and sustained for who knows how long. The only thing left to his name is the name written on his container: YUUTO. Play As YUUTO and fight your way through hordes of relentless AUTOs and escape the megastructure to find out the origins of this world.</p><h2 class=\"bb_tag\" >Gameplay</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Dynamic Difficulty - the better you are at the game, the harder the game will be. Being in higher severity will give you better rewards off power moves!</p></li><li><p class=\"bb_paragraph\" >Power Protocols - Power up, speed through, heal or pollute the environment with Proton with your power moves! (meter sold separately)</p></li><li><p class=\"bb_paragraph\" >Free Form Ligament system - Chain together any limbs together and/or hold each limb for stronger attacks!</p></li><li><p class=\"bb_paragraph\" >Combat Prowess - Gain prowess by doing certain actions in the game to boost your performance, along with boosts to your energy and health !</p></li></ul><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Culling Time - Timed Survival against enemy hordes in the CYBUNKER. Take out as many as you can and survive before the time hits 0!</p></li><li><p class=\"bb_paragraph\" >Liquidation Station - Survival with No time limit. Get the best time and defeat the designated amount of enemies in style!</p></li><li><p class=\"bb_paragraph\" >One Chance Clear - Permadeath of the main story mode. Dying here will reset the game from the beginning. </p></li><li><p class=\"bb_paragraph\" >Flat Futurism - A mix of a flat, cel-shaded graphical aesthetic blended in with complex mechanical geometry.</p></li></ul>",
+        "about_the_game": "<h2 class=\"bb_tag\" >Story</h2><p class=\"bb_paragraph\" >Proto Zero is a 3d action game set in the far future inhabited by hostile enemies known as AUTOs in an automated megastructure. Our protagonist wakes up from a cyber container, keeping him alive and sustained for who knows how long. The only thing left to his name is the name written on his container: YUUTO. Play As YUUTO and fight your way through hordes of relentless AUTOs and escape the megastructure to find out the origins of this world.</p><h2 class=\"bb_tag\" >Gameplay</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Dynamic Difficulty - the better you are at the game, the harder the game will be. Being in higher severity will give you better rewards off power moves!</p></li><li><p class=\"bb_paragraph\" >Power Protocols - Power up, speed through, heal or pollute the environment with Proton with your power moves! (meter sold separately)</p></li><li><p class=\"bb_paragraph\" >Free Form Ligament system - Chain together any limbs together and/or hold each limb for stronger attacks!</p></li><li><p class=\"bb_paragraph\" >Combat Prowess - Gain prowess by doing certain actions in the game to boost your performance, along with boosts to your energy and health !</p></li></ul><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" >Culling Time - Timed Survival against enemy hordes in the CYBUNKER. Take out as many as you can and survive before the time hits 0!</p></li><li><p class=\"bb_paragraph\" >Liquidation Station - Survival with No time limit. Get the best time and defeat the designated amount of enemies in style!</p></li><li><p class=\"bb_paragraph\" >One Chance Clear - Permadeath of the main story mode. Dying here will reset the game from the beginning. </p></li><li><p class=\"bb_paragraph\" >Flat Futurism - A mix of a flat, cel-shaded graphical aesthetic blended in with complex mechanical geometry.</p></li></ul>",
+        "short_description": "There Is No Point In Looking Back. The Only Way Left Is Forward. - O. Escape the mega complex and find out what happened to the world our Protagonist Yuuto once knew after his long slumber, in this new generation 3d action sci-fi brawler.",
+        "supported_languages": "English",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4448650/78c1a4744a825bbcff21cab5743f5c2ef10ee77b/header.jpg?t=1794460853",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4448650/ec3d58f7f00f46ae9a25d2c049aa1158913abb02/capsule_231x87.jpg?t=1794460853",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4448650/ec3d58f7f00f46ae9a25d2c049aa1158913abb02/capsule_184x69.jpg?t=1794460853",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10/11<br></li><li><strong>Processor:</strong> Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz (2.59 GHz) (Intergrated graphics)<br></li><li><strong>Graphics:</strong> Nvidia 2080 RTX Super<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 3 GB available space<br></li><li><strong>Additional Notes:</strong> Lowest possible specs tested, will need to research further. Works with ASUS ROG Ally well</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "price_overview": {
+          "currency": "USD",
+          "initial": 999,
+          "final": 999,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$9.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Oct 7, 2026"
+        }
+      }
+    }
+  }
+}

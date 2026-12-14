@@ -1,0 +1,62 @@
+{
+  "retrieved": "2026-12-14T06:27:07.387749+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=4065070&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "4065070": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Two Rocket Ascent",
+        "steam_appid": 4065070,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" >This is a physics-based game that will test your piloting skills.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >As the pilot of a spaceship equipped with two rockets, one on each side, </p><p class=\"bb_paragraph\" >you must independently control both rockets to navigate treacherous courses and reach the summit.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Dual Rocket Control:</strong> Control the thrust of each rocket individually to balance your ship and perform daring acrobatic feats.</p></li><li><p class=\"bb_paragraph\" ><strong>Unpredictable Challenges:</strong> Awaiting you are narrowing paths, moving platforms, and all sorts of obstacles trying to tip you over.</p></li><li><p class=\"bb_paragraph\" ><strong>Immersive High-Stakes Gameplay:</strong> Easy to learn, but extremely difficult to master. A single minor mistake can turn everything to dust.</p></li><li><p class=\"bb_paragraph\" ><strong>Two Challenge Modes:</strong> For a more relaxed experience, try 'Basic Mode' with intermittent save points. To test the very limits of your control, take on 'Master Mode,' where a single mistake is unforgivable.</p></li><li><p class=\"bb_paragraph\" ><strong>Purely Skill-Based:</strong> Your delicate control and judgment are the only keys to the summit. Prove you are the best pilot!</p></li><li><p class=\"bb_paragraph\" ><strong>Playtime:</strong> It is generally expected to take 2-3 hours, but depending on the circumstances, it could also take ∞ hours.</p></li></ul>",
+        "about_the_game": "<p class=\"bb_paragraph\" >This is a physics-based game that will test your piloting skills.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >As the pilot of a spaceship equipped with two rockets, one on each side, </p><p class=\"bb_paragraph\" >you must independently control both rockets to navigate treacherous courses and reach the summit.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" ></p><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Dual Rocket Control:</strong> Control the thrust of each rocket individually to balance your ship and perform daring acrobatic feats.</p></li><li><p class=\"bb_paragraph\" ><strong>Unpredictable Challenges:</strong> Awaiting you are narrowing paths, moving platforms, and all sorts of obstacles trying to tip you over.</p></li><li><p class=\"bb_paragraph\" ><strong>Immersive High-Stakes Gameplay:</strong> Easy to learn, but extremely difficult to master. A single minor mistake can turn everything to dust.</p></li><li><p class=\"bb_paragraph\" ><strong>Two Challenge Modes:</strong> For a more relaxed experience, try 'Basic Mode' with intermittent save points. To test the very limits of your control, take on 'Master Mode,' where a single mistake is unforgivable.</p></li><li><p class=\"bb_paragraph\" ><strong>Purely Skill-Based:</strong> Your delicate control and judgment are the only keys to the summit. Prove you are the best pilot!</p></li><li><p class=\"bb_paragraph\" ><strong>Playtime:</strong> It is generally expected to take 2-3 hours, but depending on the circumstances, it could also take ∞ hours.</p></li></ul>",
+        "short_description": "As the pilot of a spaceship equipped with two rockets, one on each side, you must independently control both rockets to navigate treacherous courses and reach the summit.",
+        "supported_languages": "English, French, Italian, German, Spanish - Spain, Russian, Japanese, Simplified Chinese, Traditional Chinese, Korean",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065070/4cc849b90852789f58a0240ad8cbdc3989e773fb/header.jpg?t=1768434331",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065070/be9ed1fc8137094cd237d4651760cbffc5937298/capsule_231x87.jpg?t=1768434331",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4065070/be9ed1fc8137094cd237d4651760cbffc5937298/capsule_184x69.jpg?t=1768434331",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64bit<br></li><li><strong>Processor:</strong> Intel Core i7<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 970<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 499,
+          "final": 499,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$4.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Jan 14, 2026"
+        }
+      }
+    }
+  }
+}

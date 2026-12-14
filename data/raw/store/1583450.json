@@ -1,0 +1,57 @@
+{
+  "retrieved": "2026-12-14T06:27:19.934038+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=1583450&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "1583450": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "BURNT ASHES",
+        "steam_appid": 1583450,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "Burnt Ashes is a 3D first-person game in the search and horror genre.<br><br>You are a prisoner trying to escape from prison after you have fallen into a coma,<br><br>Your job in the prison is to find a tool to open the prison door and then escape from the island<br>by the boat ... and then your adventure will start . you have to search ,  collect , escape and solve puzzles to open the gates and fall into an unknown fate . everything has a meaning , don't miss any detail<h2 class=\"bb_tag\" ><h2 class=\"bb_tag\" >note :</h2></h2>if you leave in the middle of the level , all your progress will deleted and you have to finish the level before you can access to the next level",
+        "about_the_game": "Burnt Ashes is a 3D first-person game in the search and horror genre.<br><br>You are a prisoner trying to escape from prison after you have fallen into a coma,<br><br>Your job in the prison is to find a tool to open the prison door and then escape from the island<br>by the boat ... and then your adventure will start . you have to search ,  collect , escape and solve puzzles to open the gates and fall into an unknown fate . everything has a meaning , don't miss any detail<h2 class=\"bb_tag\" ><h2 class=\"bb_tag\" >note :</h2></h2>if you leave in the middle of the level , all your progress will deleted and you have to finish the level before you can access to the next level",
+        "short_description": "Burning Ashes is a 3D first-person game in the search and horror genre. You are a prisoner trying to escape from prison after you have fallen into a coma, Your job in the prison is to find a tool to open the prison door and then escape from the island After escaping from the island by boat ...",
+        "supported_languages": "English",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583450/header.jpg?t=1717362885",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583450/capsule_231x87.jpg?t=1717362885",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1583450/capsule_184x69.jpg?t=1717362885",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 32bit<br></li><li><strong>Processor:</strong> core i5 3470<br></li><li><strong>Memory:</strong> 6 GB RAM<br></li><li><strong>Graphics:</strong> gt 1030 2gb<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 64bit<br></li><li><strong>Processor:</strong> core i3 9100f or AMD Ryzen 3 1200<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> GTX 750ti 2gb or Radeon R7 370 2gb<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 2 GB available space</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "legal_notice": "copyrighted by <h2 class=\"bb_tag\" >PANOMIXGAMES</h2>",
+        "price_overview": {
+          "currency": "USD",
+          "initial": 150,
+          "final": 150,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$1.50"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Apr 14, 2021"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "retrieved": "2026-12-14T06:27:07.736388+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=2423300",
+  "data": {
+    "appid": 2423300,
+    "name": "School Labyrinth",
+    "developer": "RainyDollGames",
+    "publisher": "RainyDollGames",
+    "score_rank": "",
+    "positive": 580,
+    "negative": 117,
+    "userscore": 0,
+    "owners": "50,000 .. 100,000",
+    "average_forever": 89,
+    "average_2weeks": 0,
+    "median_forever": 89,
+    "median_2weeks": 0,
+    "price": "699",
+    "initialprice": "699",
+    "discount": "0",
+    "ccu": 9,
+    "languages": "Japanese, English, Simplified Chinese, Korean, Spanish - Spain, Russian, French, German, Portuguese - Brazil, Traditional Chinese",
+    "genre": "Action, Indie",
+    "tags": {
+      "Horror": 72,
+      "Online Co-Op": 58,
+      "Multiplayer": 53,
+      "Procedural Generation": 50,
+      "Action": 47,
+      "Stealth": 40,
+      "Co-op": 32,
+      "Rogue-like": 29,
+      "Indie": 23,
+      "Rogue-lite": 23,
+      "3D": 20,
+      "Controller": 20,
+      "Singleplayer": 17
+    }
+  }
+}

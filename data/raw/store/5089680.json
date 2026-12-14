@@ -1,0 +1,51 @@
+{
+  "retrieved": "2026-12-14T06:27:02.406396+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=5089680&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "5089680": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Magua: Twenty Sorrows",
+        "steam_appid": 5089680,
+        "required_age": 0,
+        "is_free": true,
+        "dlc": [
+          5298700
+        ],
+        "detailed_description": "<p class=\"bb_paragraph\" >&quot;Magua: Twenty Sorrows&quot; is a combat strategy game that blends <strong>Roguelike</strong> elements and <strong>auto-battler </strong>combat<strong>.</strong> <br> <br>Assemble a team from <strong>ten factions </strong>and<strong> three classes,</strong> and make them synergize with each other.  <br><br> Strategically pick units to <strong>activate synergies</strong> and create insane <strong>combinations</strong> that boost your team!  <br> <br>Forge an unstoppable team that will crush all eighty bosses in the game.</p><p class=\"bb_paragraph\" >  <br>  <span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/8c833bcb9d6795ddac5e2a4eb3735615.poster.avif?t=1794248018\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/8c833bcb9d6795ddac5e2a4eb3735615.webm?t=1794248018\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/8c833bcb9d6795ddac5e2a4eb3735615.mp4?t=1794248018\" type=\"video/mp4\"></video></span><br><br>An auto-battler focused on the creating synergies to buff your team. <br> Upgrade your team and defeat <strong>ever stronger</strong> enemies in this Roguelike adventure.   <br> <br> <br> <strong>Combine, Open Packs, Assemble</strong><br>  <br>Strategically build your team to defeat increasingly difficult bosses, each with it's own mechanics that your team needs to counter.<br> <br>Every fight is a puzzle. Should you use Ice units to slow the boss down, Nature units to boost your team's regeneration, or maybe add a third ranged unit for more damage? Find out for yourself!<br> <br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/1633b0381b8b2701559f95edfb335e93.poster.avif?t=1794248018\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/1633b0381b8b2701559f95edfb335e93.webm?t=1794248018\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/1633b0381b8b2701559f95edfb335e93.mp4?t=1794248018\" type=\"video/mp4\"></video></span><br><br> <strong>Perks That Change Everything</strong>  <br> <br>Perks do very different things for your team: some boost stats, others change your playstyle completely. Unlock them and see which ones suit you.<br>  <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/2d3888eb9f00a8ec6d51481cf2d9970a.poster.avif?t=1794248018\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/2d3888eb9f00a8ec6d51481cf2d9970a.webm?t=1794248018\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/2d3888eb9f00a8ec6d51481cf2d9970a.mp4?t=1794248018\" type=\"video/mp4\"></video></span><br><br> <strong>Extremely High Replay Value</strong>   <br>  <br>Every run is a new tactical experiment. You will need to optimize your team to keep progressing, and every boss has different abilities that call for a different approach. One run you can build a full crit team that kills the boss before it can blink. Next, the boss counters every crit attack and makes that build useless. Find out what works and what doesn't.<br>   </p>",
+        "about_the_game": "<p class=\"bb_paragraph\" >&quot;Magua: Twenty Sorrows&quot; is a combat strategy game that blends <strong>Roguelike</strong> elements and <strong>auto-battler </strong>combat<strong>.</strong> <br> <br>Assemble a team from <strong>ten factions </strong>and<strong> three classes,</strong> and make them synergize with each other.  <br><br> Strategically pick units to <strong>activate synergies</strong> and create insane <strong>combinations</strong> that boost your team!  <br> <br>Forge an unstoppable team that will crush all eighty bosses in the game.</p><p class=\"bb_paragraph\" >  <br>  <span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/8c833bcb9d6795ddac5e2a4eb3735615.poster.avif?t=1794248018\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/8c833bcb9d6795ddac5e2a4eb3735615.webm?t=1794248018\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/8c833bcb9d6795ddac5e2a4eb3735615.mp4?t=1794248018\" type=\"video/mp4\"></video></span><br><br>An auto-battler focused on the creating synergies to buff your team. <br> Upgrade your team and defeat <strong>ever stronger</strong> enemies in this Roguelike adventure.   <br> <br> <br> <strong>Combine, Open Packs, Assemble</strong><br>  <br>Strategically build your team to defeat increasingly difficult bosses, each with it's own mechanics that your team needs to counter.<br> <br>Every fight is a puzzle. Should you use Ice units to slow the boss down, Nature units to boost your team's regeneration, or maybe add a third ranged unit for more damage? Find out for yourself!<br> <br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/1633b0381b8b2701559f95edfb335e93.poster.avif?t=1794248018\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/1633b0381b8b2701559f95edfb335e93.webm?t=1794248018\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/1633b0381b8b2701559f95edfb335e93.mp4?t=1794248018\" type=\"video/mp4\"></video></span><br><br> <strong>Perks That Change Everything</strong>  <br> <br>Perks do very different things for your team: some boost stats, others change your playstyle completely. Unlock them and see which ones suit you.<br>  <br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/2d3888eb9f00a8ec6d51481cf2d9970a.poster.avif?t=1794248018\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/2d3888eb9f00a8ec6d51481cf2d9970a.webm?t=1794248018\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/extras/2d3888eb9f00a8ec6d51481cf2d9970a.mp4?t=1794248018\" type=\"video/mp4\"></video></span><br><br> <strong>Extremely High Replay Value</strong>   <br>  <br>Every run is a new tactical experiment. You will need to optimize your team to keep progressing, and every boss has different abilities that call for a different approach. One run you can build a full crit team that kills the boss before it can blink. Next, the boss counters every crit attack and makes that build useless. Find out what works and what doesn't.<br>   </p>",
+        "short_description": "An autobattler focused on the creating synergies to buff your team. Upgrade your units and defeat increasingly stronger enemies in this rogue-like game.",
+        "supported_languages": "English<strong>*</strong>, French<strong>*</strong>, German<strong>*</strong>, Spanish - Spain<strong>*</strong>, Simplified Chinese<strong>*</strong>, Japanese<strong>*</strong>, Korean<strong>*</strong>, Portuguese - Brazil<strong>*</strong>, Russian<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/6d70b490c2d2ee790f416fbd220c5a1db57e2b25/header.jpg?t=1794248018",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/d6c0f1824e23c1a7b9be62b84df2ef09197c8e3e/capsule_231x87.jpg?t=1794248018",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5089680/d6c0f1824e23c1a7b9be62b84df2ef09197c8e3e/capsule_184x69.jpg?t=1794248018",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> 1.66 GHz<br></li><li><strong>Memory:</strong> 4 GB RAM<br></li><li><strong>Graphics:</strong> Integrated will be fine<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> would be nice</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>Processor:</strong> 1.66 GHz<br></li><li><strong>Memory:</strong> 4 GB RAM</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "genres": [
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          },
+          {
+            "id": "37",
+            "description": "Free To Play"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Nov 9, 2026"
+        }
+      }
+    }
+  }
+}

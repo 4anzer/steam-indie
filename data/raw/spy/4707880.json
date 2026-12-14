@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-12-14T06:26:30.190660+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=4707880",
+  "data": {
+    "appid": 4707880,
+    "name": "WORJONG",
+    "developer": "Circle KEN",
+    "publisher": "Circle KEN",
+    "score_rank": "",
+    "positive": 0,
+    "negative": 0,
+    "userscore": 0,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "420",
+    "initialprice": "600",
+    "discount": "30",
+    "ccu": 0,
+    "languages": "English, Simplified Chinese, Japanese, Traditional Chinese, Korean",
+    "genre": "Adventure, Casual, Indie, Strategy",
+    "tags": []
+  }
+}

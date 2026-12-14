@@ -1,0 +1,129 @@
+{
+  "created": "2026-12-14T06:39:28.695021+00:00",
+  "cutoff": "2026-12-13",
+  "before": 155369,
+  "after": 144946,
+  "duplicate": 0,
+  "rejected": {
+    "identitas tidak valid": 3,
+    "indikasi demo, playtest atau konten tambahan": 8246,
+    "indikasi perangkat lunak atau film": 1781,
+    "genre game tidak teridentifikasi": 393
+  },
+  "examples": {
+    "identitas tidak valid": [
+      "3444560",
+      "2389310",
+      "396420"
+    ],
+    "indikasi demo, playtest atau konten tambahan": [
+      "4018010",
+      "3240600",
+      "3677210"
+    ],
+    "indikasi perangkat lunak atau film": [
+      "1683350",
+      "3276060",
+      "2766430"
+    ],
+    "genre game tidak teridentifikasi": [
+      "2332940",
+      "3411020",
+      "546170"
+    ]
+  },
+  "fields": {
+    "owners": {
+      "missing": 35881,
+      "zero": 0,
+      "examples": [
+        11240,
+        11340,
+        11370
+      ],
+      "outliers": 25407,
+      "high_examples": [
+        10,
+        20,
+        30
+      ]
+    },
+    "price_usd": {
+      "missing": 0,
+      "zero": 20987,
+      "examples": [],
+      "outliers": 2506,
+      "high_examples": [
+        2870,
+        7200,
+        8930
+      ]
+    },
+    "positive_ratio": {
+      "missing": 62927,
+      "zero": 2605,
+      "examples": [
+        1620,
+        8640,
+        8780
+      ]
+    },
+    "tags": {
+      "missing": 62741,
+      "zero": null,
+      "examples": [
+        1620,
+        8640,
+        8780
+      ]
+    },
+    "metacritic": {
+      "missing": 140661,
+      "zero": 0,
+      "examples": [
+        20,
+        40,
+        50
+      ]
+    },
+    "playtime_minutes": {
+      "missing": 0,
+      "zero": 120407,
+      "examples": []
+    },
+    "revenue": {
+      "missing": 35881,
+      "zero": 11419,
+      "examples": [
+        11240,
+        11340,
+        11370
+      ],
+      "outliers": 10002,
+      "high_examples": [
+        10,
+        20,
+        30
+      ]
+    }
+  },
+  "spy_unique": 2158,
+  "spy_matches": 2137,
+  "store_success": 44,
+  "store_matches": 44,
+  "api_files": {
+    "all": 3,
+    "spy": 40,
+    "store": 44
+  },
+  "start": "1997-06-30",
+  "end": "2026-12-12",
+  "sha256": "ccd6cbc7a404e8b9bfb8f9511205095330f2bf60d17f9ef25a1fe6155979470f",
+  "kaggle": {
+    "url": "https://www.kaggle.com/api/v1/datasets/download/fronkongames/steam-games-dataset",
+    "version": 65,
+    "downloaded": "2026-12-14T06:22:22.205072+00:00",
+    "bytes": 384839871,
+    "sha256": "950e99b34de351b5411e3dfdbd307338b6abac88e40b96125de9626769376aca"
+  }
+}

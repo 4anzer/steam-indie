@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<title>Rilis Indie · Analisis game Steam</title>
+<link rel="icon" href="/mark.svg"><link rel="preload" href="/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati navigasi</a>
+<div class="shell">
+<aside id="rail">
+<div class="brand"><img width="35" height="35" alt="" src="/mark.svg">Rilis Indie</div>
+<nav aria-label="Analisis" id="nav"></nav>
+<div class="foot">
+<button id="openInfo"><i data-lucide="book-open"></i>Metode &amp; sumber</button>
+<button id="theme"><i data-lucide="moon"></i>Tema gelap</button>
+<div class="stamp"><span id="source">Katalog Steam</span><small id="stamp"></small></div>
+</div>
+</aside>
+<div class="shade" id="shade"></div>
+<main id="main">
+<header><button id="menu" aria-label="Buka menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+<div class="crumb"><span>Steam</span><i data-lucide="chevron-right"></i><strong id="crumb">Ringkasan</strong></div>
+<div class="tools">
+<button id="filters" aria-expanded="false"><i data-lucide="sliders-horizontal"></i>Filter<span id="nfilters"></span></button>
+<button id="download" disabled><i data-lucide="download"></i><span>Unduh CSV</span></button>
+</div></header>
+<div class="body">
+<div class="headline"><div><h1 id="title">Pasar game indie</h1><div id="context" class="muted"></div></div>
+<div class="quick"><label for="period">Periode</label><select id="period"><option value="2020">2020 – 2025</option><option value="2021">2021 – 2025</option><option value="2023">2023 – 2025</option><option value="all">Semua tahun</option><option value="custom">Pilih sendiri</option></select></div></div>
+<form id="panel" hidden>
+<div class="fields">
+<label>Dari tahun<input name="from" type="number" required min="1997" max="2026" value="2020"></label>
+<label>Sampai tahun<input name="to" type="number" required min="1997" max="2026" value="2025"></label>
+<label>Genre<select name="genre"><option value="">Semua genre</option></select></label>
+<label>Tag<select name="tag"><option value="">Semua tag</option></select></label>
+<label>Harga min. (USD)<input name="min" type="number" min="0" max="999.99" value="0" step="0.01" required></label>
+<label>Harga maks. (USD)<input name="max" type="number" min="0" max="999.99" value="999.99" step="0.01" required></label>
+<label>Akses<select name="mode"><option value="all">Semua</option><option value="paid">Berbayar</option><option value="free">Gratis</option></select></label>
+<label class="check"><input type="checkbox" name="indie" checked> Hanya label Indie</label>
+</div>
+<div class="actions"><span role="alert" id="error"></span><button type="button" id="reset">Atur ulang</button><button class="primary">Terapkan filter</button></div>
+</form>
+<form id="brief" hidden><label>Genre yang ingin dibuat<select id="choice"><option value="">Pilih otomatis</option></select></label>
+<label>Batas harga jual (USD)<input id="budget" type="number" min="0" max="999.99" value="20" step="0.01" required></label>
+<button class="primary">Bandingkan <i data-lucide="arrow-right"></i></button></form>
+<div id="notice" role="status"></div>
+<section id="report" aria-live="polite"><p class="loading">Membaca katalog game…</p></section>
+<footer><span>Analisis tren rilis game Steam untuk keputusan developer indie</span><button id="method">Metode &amp; sumber <i data-lucide="arrow-up-right"></i></button></footer>
+</div>
+</main>
+</div>
+<dialog id="info"><form method="dialog"><button aria-label="Tutup"><i data-lucide="x"></i></button></form>
+<h2>Metode &amp; sumber</h2><p id="audit"></p>
+<h3>Bagaimana angka dihitung?</h3>
+<p>Pemilik dihitung dari titik tengah rentang SteamSpy. Rentang 0–0 dianggap tidak tersedia. Omzet adalah perkiraan pemilik dikali harga saat data diambil. Biaya, pengembalian dana, bundel dan diskon historis tidak terukur. Laba aktual tidak diketahui.</p>
+<p>Ulasan positif adalah rata-rata rasio positif tiap game yang mempunyai ulasan. Median dan rata-rata melewati data kosong. Satu game bisa muncul di beberapa genre atau tag.</p>
+<h3>Peluang dan risiko</h3>
+<p>Skor mentah = median omzet × rasio positif ÷ jumlah game. Skor relatif adalah 100 kali skor mentah dibagi nilai tertinggi yang memenuhi syarat dalam tabel yang sama. Semua nol menghasilkan skor nol. Minimal 30 game memiliki omzet dan 30 memiliki ulasan, masing-masing mencakup setidaknya setengah kelompok.</p>
+<p>Risiko mengukur bagian game dengan batas bawah pemilik di bawah 20.000, dari game yang estimasinya tersedia. Indeks pilihan = skor mentah kombinasi × (1 − risiko). Untuk game gratis, median pemilik menggantikan omzet. Kelompok kecil diuntungkan oleh rumus ini.</p>
+<h3>Batas data</h3><p>Usia game dan hilangnya judul dari toko dapat memengaruhi hasil. Label Indie tidak memverifikasi ukuran studio. Game dengan harga nol bisa sedang promosi. Tahun 2026 belum lengkap.</p>
+<p><a href="https://www.kaggle.com/datasets/fronkongames/steam-games-dataset" rel="noreferrer" target="_blank">Kaggle · Fronkon Games v65</a> / <a href="https://steamspy.com/api.php" rel="noreferrer" target="_blank">SteamSpy</a> / <a href="https://store.steampowered.com/" rel="noreferrer" target="_blank">Steam Store</a></p>
+<a href="/licenses.txt" rel="noreferrer" target="_blank">Lisensi komponen</a></dialog>
+</body></html>

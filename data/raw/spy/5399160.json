@@ -1,0 +1,40 @@
+{
+  "retrieved": "2026-12-14T06:27:25.074385+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=5399160",
+  "data": {
+    "appid": 5399160,
+    "name": "67 hidden 67´s",
+    "developer": "hutm4nn",
+    "publisher": "hutm4nn",
+    "score_rank": 39,
+    "positive": 2,
+    "negative": 5,
+    "userscore": 28,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "99",
+    "initialprice": "99",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English, French, Italian, German, Spanish - Spain, Arabic, Portuguese - Brazil, Bulgarian, Traditional Chinese, Simplified Chinese, Danish, Finnish, Greek, Indonesian, Japanese, Korean, Malay, Dutch, Norwegian, Polish, Portuguese - Portugal, Romanian, Russian, Swedish, Spanish - Latin America, Thai, Czech, Turkish, Ukrainian, Hungarian, Vietnamese, Afrikaans, Albanian, Amharic, Armenian, Azerbaijani, Assamese, Basque, Belarusian, Bangla, Bosnian,",
+    "genre": "Adventure, Casual, Indie, Strategy",
+    "tags": {
+      "Casual": 82,
+      "e-sports": 76,
+      "Hobby Sim": 73,
+      "Minimalist": 70,
+      "1990's": 67,
+      "Tabletop": 60,
+      "Strategy": 58,
+      "Adventure": 52,
+      "Indie": 50,
+      "Hidden Object": 32,
+      "Hand-drawn": 30,
+      "Artificial Intelligence": 28,
+      "Singleplayer": 26
+    }
+  }
+}

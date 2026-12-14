@@ -1,0 +1,57 @@
+{
+  "retrieved": "2026-12-14T06:26:59.866767+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=1184470&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "1184470": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "ASTROPUPPA",
+        "steam_appid": 1184470,
+        "required_age": "18",
+        "is_free": false,
+        "detailed_description": "<i>Destroy all the asteroids and your self-esteem!!!</i><br>ASTROPUPPA will challenge you in a super colourful (it's black and white) 3D (not true, it's 2D) battle (part of the time) against asteroids and a lot of stupid space things and creatures!<br><br>Your goal is to get the &quot;perfect run&quot; and reach a score of 8888.<br>If you can't make it, it's because you kind of suck. Don't go saying &quot;Ah, it's too hard!&quot;<br>So please, if you die and get a game over, don't say the game is too punishing or whatever. It's because you S-U-C-K.<br><br><strong>Game features:</strong><br>- fourteen (13) levels with a ton of unpredictable stuff;<br>- audio FX made by the developer's own mouth;<br>- hand-drawn (more or less) Asteroids-style graphics;<br>- advanced instructions to become an ASTROPUPPA Jedi;<br>- lots of white pixels and even more, way way more, black pixels;<br>- brutally hard game mechanics to test how long you can last without getting mad and smashing your keyboard;<br>- hypocritical, completely useless elements for people with no human sensitivity at all;<br>- press random keys and maybe something will happen.<br><br>HINT 1: PAUSE KILLS!<br>HINT B: DON'T DRINK AND DRIVE!<br>(it has nothing to do with the game, but don't drive after drinking anyway, even if it was just water)<br><br>Finally, if you can't win and you make a fool of yourself, don't leave a bad review. PUPPA again. It's a game that costs less than <strong>*** $200 ***</strong>, which is next to nothing for a rich person like you. It's not long: you just need to spend a few dozen minutes on it every now and then (for 20-30 years) to master it and reach the legendary score of 8888. If you can't make it, it's not the game's fault. So if you leave a bad review, it basically means you're a NOOB.",
+        "about_the_game": "<i>Destroy all the asteroids and your self-esteem!!!</i><br>ASTROPUPPA will challenge you in a super colourful (it's black and white) 3D (not true, it's 2D) battle (part of the time) against asteroids and a lot of stupid space things and creatures!<br><br>Your goal is to get the &quot;perfect run&quot; and reach a score of 8888.<br>If you can't make it, it's because you kind of suck. Don't go saying &quot;Ah, it's too hard!&quot;<br>So please, if you die and get a game over, don't say the game is too punishing or whatever. It's because you S-U-C-K.<br><br><strong>Game features:</strong><br>- fourteen (13) levels with a ton of unpredictable stuff;<br>- audio FX made by the developer's own mouth;<br>- hand-drawn (more or less) Asteroids-style graphics;<br>- advanced instructions to become an ASTROPUPPA Jedi;<br>- lots of white pixels and even more, way way more, black pixels;<br>- brutally hard game mechanics to test how long you can last without getting mad and smashing your keyboard;<br>- hypocritical, completely useless elements for people with no human sensitivity at all;<br>- press random keys and maybe something will happen.<br><br>HINT 1: PAUSE KILLS!<br>HINT B: DON'T DRINK AND DRIVE!<br>(it has nothing to do with the game, but don't drive after drinking anyway, even if it was just water)<br><br>Finally, if you can't win and you make a fool of yourself, don't leave a bad review. PUPPA again. It's a game that costs less than <strong>*** $200 ***</strong>, which is next to nothing for a rich person like you. It's not long: you just need to spend a few dozen minutes on it every now and then (for 20-30 years) to master it and reach the legendary score of 8888. If you can't make it, it's not the game's fault. So if you leave a bad review, it basically means you're a NOOB.",
+        "short_description": "Destroy all the asteroids and your self-esteem! Prove to yourself that you're not a NOOB by reaching the perfect score of 8888! 8===&gt; A tough game for tough gamers!",
+        "supported_languages": "English, Italian",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184470/header.jpg?t=1793367185",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184470/capsule_231x87.jpg?t=1793367185",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1184470/capsule_184x69.jpg?t=1793367185",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows Vista<br></li><li><strong>Processor:</strong> 1 GHz<br></li><li><strong>Memory:</strong> 512 MB RAM<br></li><li><strong>Graphics:</strong> 3D Accelerated 128MB Graphics Card<br></li><li><strong>DirectX:</strong> Version 9.0c<br></li><li><strong>Storage:</strong> 20 MB available space<br></li><li><strong>Sound Card:</strong> Yes</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS *:</strong> Windows 7 and later<br></li><li><strong>Processor:</strong> 2 GHz<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>Graphics:</strong> 3D Accelerated 128MB Graphics Card<br></li><li><strong>DirectX:</strong> Version 9.0<br></li><li><strong>Storage:</strong> 20 MB available space<br></li><li><strong>Sound Card:</strong> Yes</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "legal_notice": "(c) 1987 Dev.Id Games",
+        "price_overview": {
+          "currency": "USD",
+          "initial": 99,
+          "final": 99,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$0.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Dec 6, 2019"
+        }
+      }
+    }
+  }
+}

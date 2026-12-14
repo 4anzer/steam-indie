@@ -1,0 +1,13 @@
+﻿urutan,pemeriksaan,lolos,jumlah_gagal,catatan
+1,jumlah_baris,True,0,Ada 144946 baris. Minimal 50000.
+2,skema_dan_tipe,True,0,"Wajib ada: appid BIGINT, name VARCHAR, release_date TIMESTAMP, price_usd DOUBLE, owners DOUBLE, revenue DOUBLE, positive_ratio DOUBLE, genres VARCHAR, tags VARCHAR."
+3,appid,True,0,"Kunci tidak kosong, lebih dari 0, dan tidak ganda. Kosong: 0. Ganda: 0."
+4,name,True,0,Spasi atau string kosong ditolak. Null diizinkan: 0.
+5,release_date,True,0,"Bila terisi, tanggal antara 1990-01-01 dan hari ini. Null diizinkan: 0."
+6,price_usd,True,0,"Bila terisi, angka berhingga dan tidak negatif. Null diizinkan: 0."
+7,owners,True,0,"Bila terisi, angka berhingga dan tidak negatif. Null diizinkan: 35881."
+8,revenue,True,0,"Bila pemilik dan harga terisi, omzet selisih paling banyak 1 sen dari pemilik dikali harga. Selain itu omzet harus kosong. Null: 35881."
+9,positive_ratio,True,0,"Bila terisi, nilai 0 sampai 1. Null diizinkan: 62927."
+10,genres,True,0,"Bila terisi, daftar dipisah | tanpa token kosong. Null diizinkan: 0."
+11,tags,True,0,String kosong berarti tidak ada tag. Token | yang kosong ditolak. Null atau kosong: 62741.
+12,semua,True,0,Lolos bila setiap pemeriksaan di atas lolos.

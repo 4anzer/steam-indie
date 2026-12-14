@@ -1,0 +1,32 @@
+{
+  "retrieved": "2026-12-14T06:26:12.884869+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=303940",
+  "data": {
+    "appid": 303940,
+    "name": "CAPSULE",
+    "developer": "Adam Saltsman, Robin Arnott",
+    "publisher": "Finji",
+    "score_rank": 61,
+    "positive": 98,
+    "negative": 32,
+    "userscore": 75,
+    "owners": "20,000 .. 50,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "499",
+    "initialprice": "499",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English",
+    "genre": "Indie",
+    "tags": {
+      "Indie": 28,
+      "Survival": 17,
+      "Atmospheric": 13,
+      "Minimalist": 9,
+      "Singleplayer": 8
+    }
+  }
+}

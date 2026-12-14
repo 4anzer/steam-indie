@@ -1,0 +1,62 @@
+{
+  "retrieved": "2026-12-14T06:26:07.375308+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=4471000&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "4471000": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Tower Defense Ultimate: Crashfall Protocol",
+        "steam_appid": 4471000,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" >Tower Defense Ultimate: Crashfall Protocol is a single-player sci-fi tower defense game about holding the line against alien assaults and turning a desperate defense into a crushing counterforce.</p><p class=\"bb_paragraph\" >Build your defenses, manage your resources, and adapt your loadout as enemy waves grow deadlier. Unlock new towers, upgrade your options, and deploy powerful special abilities to survive the invasion.</p><p class=\"bb_paragraph\" >Key Features</p><p class=\"bb_paragraph\" >• Defend your base against escalating alien attacks</p><p class=\"bb_paragraph\" >• Build and optimize layered tower defenses in real time</p><p class=\"bb_paragraph\" >• Unlock new towers, specials, and progression upgrades</p><p class=\"bb_paragraph\" >• Customize your loadout to match different threats and playstyles</p><p class=\"bb_paragraph\" >• Push through a campaign of increasingly dangerous battles</p><p class=\"bb_paragraph\" >• Chase higher scores and stronger runs as you refine your strategy</p><p class=\"bb_paragraph\" >Every wave is a new test of positioning, timing, and resource management. Hold the line, outbuild the swarm, and stop the Crashfall.</p><p class=\"bb_paragraph\" ></p>",
+        "about_the_game": "<p class=\"bb_paragraph\" >Tower Defense Ultimate: Crashfall Protocol is a single-player sci-fi tower defense game about holding the line against alien assaults and turning a desperate defense into a crushing counterforce.</p><p class=\"bb_paragraph\" >Build your defenses, manage your resources, and adapt your loadout as enemy waves grow deadlier. Unlock new towers, upgrade your options, and deploy powerful special abilities to survive the invasion.</p><p class=\"bb_paragraph\" >Key Features</p><p class=\"bb_paragraph\" >• Defend your base against escalating alien attacks</p><p class=\"bb_paragraph\" >• Build and optimize layered tower defenses in real time</p><p class=\"bb_paragraph\" >• Unlock new towers, specials, and progression upgrades</p><p class=\"bb_paragraph\" >• Customize your loadout to match different threats and playstyles</p><p class=\"bb_paragraph\" >• Push through a campaign of increasingly dangerous battles</p><p class=\"bb_paragraph\" >• Chase higher scores and stronger runs as you refine your strategy</p><p class=\"bb_paragraph\" >Every wave is a new test of positioning, timing, and resource management. Hold the line, outbuild the swarm, and stop the Crashfall.</p><p class=\"bb_paragraph\" ></p>",
+        "short_description": "Defend your base against relentless alien waves in a sci-fi tower defense strategy game. Build deadly kill zones, unlock new towers and special abilities, and adapt your loadout to survive escalating assaults across a hostile campaign.",
+        "supported_languages": "English",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4471000/3112ffd7badf712b6712ba2dfe37a1679f27f9ad/header.jpg?t=1774944263",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4471000/7028a6a83c93b08e41f6eab79fbe7a13b4696c28/capsule_231x87.jpg?t=1774944263",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4471000/7028a6a83c93b08e41f6eab79fbe7a13b4696c28/capsule_184x69.jpg?t=1774944263",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-2400 / AMD FX-6300<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 750 Ti / AMD Radeon R7 265<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 2 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>VR Support:</strong> None<br></li><li><strong>Additional Notes:</strong> 64-bit processor and operating system required</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 or Windows 11 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-6600 / AMD Ryzen 5 1600<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1060 6GB / AMD Radeon RX 580<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 4 GB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>VR Support:</strong> None<br></li><li><strong>Additional Notes:</strong> SSD recommended</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 1199,
+          "final": 1199,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$11.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Mar 31, 2026"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "retrieved": "2026-12-14T06:27:22.988920+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=659630",
+  "data": {
+    "appid": 659630,
+    "name": "Tiny Toyfare",
+    "developer": "Super Suite Studios",
+    "publisher": "Super Suite Studios",
+    "score_rank": 61,
+    "positive": 34,
+    "negative": 11,
+    "userscore": 75,
+    "owners": "50,000 .. 100,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "0",
+    "initialprice": "0",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English",
+    "genre": "Action, Free To Play, Indie, Strategy",
+    "tags": {
+      "Free to Play": 28,
+      "Indie": 25,
+      "Strategy": 24,
+      "Action": 24,
+      "Tower Defense": 15
+    }
+  }
+}

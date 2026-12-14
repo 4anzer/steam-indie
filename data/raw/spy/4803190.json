@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-12-14T06:26:55.224966+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=4803190",
+  "data": {
+    "appid": 4803190,
+    "name": "Nudist Escape:Nude Fishing",
+    "developer": "Mopp4Studios",
+    "publisher": "Mopp4Studios, DisturbingExcitement",
+    "score_rank": "",
+    "positive": 0,
+    "negative": 0,
+    "userscore": 0,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "65",
+    "initialprice": "199",
+    "discount": "67",
+    "ccu": 0,
+    "languages": "English",
+    "genre": "Action, Indie, Simulation, Sports",
+    "tags": []
+  }
+}

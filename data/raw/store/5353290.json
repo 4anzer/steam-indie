@@ -1,0 +1,63 @@
+{
+  "retrieved": "2026-12-14T06:27:12.444492+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=5353290&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "5353290": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "WebBound Solitaire",
+        "steam_appid": 5353290,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<h2 class=\"bb_tag\" >Classic Spider Solitaire — with a sense of progress</h2><p class=\"bb_paragraph\" >Every hand you play counts. Points build your global score, coins unlock relics and themes, and stars open new zones on the map. Short, satisfying sessions of 2–5 minutes, perfect for &quot;just one more deal&quot;.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Campaign map</strong> — 116 levels across 29 unique zones, from the Forest and the Occult Library to Beyond the Weave. Each zone ends with a boss deal.</p></li><li><p class=\"bb_paragraph\" ><strong>4 stars per level </strong>— win the hand, then chase three bonus goals: no undo, under X moves, and a target score. Watch them light up live as you play.</p></li><li><p class=\"bb_paragraph\" ><strong>Freeplay</strong> — 1, 2 or 4 suits across Easy, Medium, Hard and Extreme, each with its own rules (undo budgets, reserve slot, stock deals).</p></li><li><p class=\"bb_paragraph\" ><strong>Endless runs</strong> — chain deal after deal and bank your run on a local leaderboard for every suit and difficulty.</p></li><li><p class=\"bb_paragraph\" ><strong>Daily Spider</strong> — one fixed deal per day with 3 objectives, win streaks, and a calendar of your history.</p></li><li><p class=\"bb_paragraph\" ><strong>Daily quests &amp; login rewards</strong> — small goals every day.</p></li><li><p class=\"bb_paragraph\" ><strong>Relics</strong> — permanent bonuses earned through play.</p></li><li><p class=\"bb_paragraph\" ><strong>8 ranks</strong> — Novice to Legend, and every rank-up unlocks a new theme.</p></li><li><p class=\"bb_paragraph\" > <strong>Make the table yours</strong> — 9 card face designs, each with its own court figures, ornate aces and lettering, plus illustrated card backs and table backgrounds. Mix and match them in the Shop.</p></li><li><p class=\"bb_paragraph\" ><strong>Juicy feedback</strong> — combo chains, score pops, and the classic win cascade.</p></li></ul><h2 class=\"bb_tag\" >Fair by design</h2><h2 class=\"bb_tag\" >One-time purchase. No ads, no energy timers, no microtransactions.</h2>",
+        "about_the_game": "<h2 class=\"bb_tag\" >Classic Spider Solitaire — with a sense of progress</h2><p class=\"bb_paragraph\" >Every hand you play counts. Points build your global score, coins unlock relics and themes, and stars open new zones on the map. Short, satisfying sessions of 2–5 minutes, perfect for &quot;just one more deal&quot;.</p><h2 class=\"bb_tag\" >Features</h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Campaign map</strong> — 116 levels across 29 unique zones, from the Forest and the Occult Library to Beyond the Weave. Each zone ends with a boss deal.</p></li><li><p class=\"bb_paragraph\" ><strong>4 stars per level </strong>— win the hand, then chase three bonus goals: no undo, under X moves, and a target score. Watch them light up live as you play.</p></li><li><p class=\"bb_paragraph\" ><strong>Freeplay</strong> — 1, 2 or 4 suits across Easy, Medium, Hard and Extreme, each with its own rules (undo budgets, reserve slot, stock deals).</p></li><li><p class=\"bb_paragraph\" ><strong>Endless runs</strong> — chain deal after deal and bank your run on a local leaderboard for every suit and difficulty.</p></li><li><p class=\"bb_paragraph\" ><strong>Daily Spider</strong> — one fixed deal per day with 3 objectives, win streaks, and a calendar of your history.</p></li><li><p class=\"bb_paragraph\" ><strong>Daily quests &amp; login rewards</strong> — small goals every day.</p></li><li><p class=\"bb_paragraph\" ><strong>Relics</strong> — permanent bonuses earned through play.</p></li><li><p class=\"bb_paragraph\" ><strong>8 ranks</strong> — Novice to Legend, and every rank-up unlocks a new theme.</p></li><li><p class=\"bb_paragraph\" > <strong>Make the table yours</strong> — 9 card face designs, each with its own court figures, ornate aces and lettering, plus illustrated card backs and table backgrounds. Mix and match them in the Shop.</p></li><li><p class=\"bb_paragraph\" ><strong>Juicy feedback</strong> — combo chains, score pops, and the classic win cascade.</p></li></ul><h2 class=\"bb_tag\" >Fair by design</h2><h2 class=\"bb_tag\" >One-time purchase. No ads, no energy timers, no microtransactions.</h2>",
+        "short_description": "A Spider Solitaire game with a journey. Climb a 116-level campaign across 29 unique zones, beat boss deals, earn up to 4 stars per level, collect relics and themes, and rank up from Novice to Legend. Or relax with Freeplay, Endless runs and a new Daily Spider every day.",
+        "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353290/cf08c00f1d82c06589b96e1e69210b091258e4a1/header.jpg?t=1794822270",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353290/9e4ccdd8edd591ba156d120f00f6f316f5d36236/capsule_231x87.jpg?t=1794822270",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5353290/9e4ccdd8edd591ba156d120f00f6f316f5d36236/capsule_184x69.jpg?t=1794822270",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Dual-core 2.0 GHz<br></li><li><strong>Memory:</strong> 4096 MB RAM<br></li><li><strong>Graphics:</strong> DirectX 11 compatible GPU with 512 MB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 500 MB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>Additional Notes:</strong> No internet connection required to play.</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11 64-bit<br></li><li><strong>Processor:</strong> Quad-core 2.5 GHz<br></li><li><strong>Memory:</strong> 4096 MB RAM<br></li><li><strong>Graphics:</strong> DirectX 11 compatible GPU with 1 GB VRAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 500 MB available space<br></li><li><strong>Sound Card:</strong> DirectX compatible<br></li><li><strong>Additional Notes:</strong> Supports resolutions up to 3840×2160. Controller supported.</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS 12 Monterey<br></li><li><strong>Processor:</strong> Apple Silicon or Intel<br></li><li><strong>Memory:</strong> 2048 MB RAM<br></li><li><strong>Graphics:</strong> Metal-capable GPU<br></li><li><strong>Storage:</strong> 400 MB available space<br></li><li><strong>Additional Notes:</strong> Native Apple Silicon and Intel support. Steam Cloud saves.</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS 13 Ventura or later<br></li><li><strong>Processor:</strong> Apple M1 or Intel Core i5<br></li><li><strong>Memory:</strong> 4096 MB RAM<br></li><li><strong>Graphics:</strong> Any Mac GPU from 2016 or later<br></li><li><strong>Storage:</strong> 400 MB available space</li></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 22.04 or SteamOS 3<br></li><li><strong>Processor:</strong> 64-bit dual-core, 2 GHz<br></li><li><strong>Memory:</strong> 2048 MB RAM<br></li><li><strong>Graphics:</strong> OpenGL 3.3 or Vulkan capable GPU<br></li><li><strong>Storage:</strong> 400 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Ubuntu 24.04 or later<br></li><li><strong>Processor:</strong> 64-bit quad-core<br></li><li><strong>Memory:</strong> 4096 MB RAM<br></li><li><strong>Graphics:</strong> Vulkan capable GPU<br></li><li><strong>Storage:</strong> 400 MB available space</li></ul>"
+        },
+        "legal_notice": "© 2026 ParALImedia. All rights reserved.",
+        "price_overview": {
+          "currency": "USD",
+          "initial": 299,
+          "final": 299,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$2.99"
+        },
+        "genres": [
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Oct 20, 2026"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "retrieved": "2026-12-14T06:26:57.716639+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=1184470",
+  "data": {
+    "appid": 1184470,
+    "name": "ASTROPUPPA",
+    "developer": "Dev.Id Games",
+    "publisher": "IV Productions",
+    "score_rank": 100,
+    "positive": 3,
+    "negative": 0,
+    "userscore": 100,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "99",
+    "initialprice": "99",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English, Italian",
+    "genre": "Action, Casual, Indie",
+    "tags": {
+      "Action": 31,
+      "Indie": 31,
+      "Casual": 31,
+      "Sexual Content": 29,
+      "Pixel Graphics": 11,
+      "Bullet Hell": 11,
+      "Comedy": 10
+    }
+  }
+}

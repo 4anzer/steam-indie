@@ -1,0 +1,69 @@
+{
+  "retrieved": "2026-12-14T06:27:27.377243+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=5399160&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "5399160": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "67 hidden 67´s",
+        "steam_appid": 5399160,
+        "required_age": 0,
+        "is_free": false,
+        "dlc": [
+          5461180
+        ],
+        "detailed_description": "<h2 class=\"bb_tag\" >Meme Town is hiding 67 hidden 67s.</h2><p class=\"bb_paragraph\" >67 Hidden 67's is a hidden-object game in one giant hand-drawn picture. Meme Town is packed with shops, cats, frogs, NPCs and chaos - No Cap Cafe, Stonks Bank, Yeet Gym, NPC Hotel, Aura Spa, Based Bakery and more. Somewhere in it are exactly 67 67s.</p><p class=\"bb_paragraph\" >A few sit out in the open. Most are tiny and gray, drawn into roofs, smoke, shop signs and scribbles. Zoom in, click one, and it gets circled and counted. You win at 67 / 67.</p><h2 class=\"bb_tag\" >What's in it</h2><ul class=\"bb_ul\"><li>One big hand-drawn meme town to search</li><li>67 hidden 67s - and no other number</li><li>Drag, scroll and zoom with mouse, keys or touch</li><li>Every 67 you find stays marked</li><li>A hint button when you are stuck</li><li>A pink-and-green menu with a 6 and a 7 that shake on their own</li><li>Windowed or fullscreen, volume from 0 to 67</li><li>100 Steam achievements: one for each 67, plus playtime from 1 minute to 2 hours</li></ul><h2 class=\"bb_tag\" >Find all 67.</h2>",
+        "about_the_game": "<h2 class=\"bb_tag\" >Meme Town is hiding 67 hidden 67s.</h2><p class=\"bb_paragraph\" >67 Hidden 67's is a hidden-object game in one giant hand-drawn picture. Meme Town is packed with shops, cats, frogs, NPCs and chaos - No Cap Cafe, Stonks Bank, Yeet Gym, NPC Hotel, Aura Spa, Based Bakery and more. Somewhere in it are exactly 67 67s.</p><p class=\"bb_paragraph\" >A few sit out in the open. Most are tiny and gray, drawn into roofs, smoke, shop signs and scribbles. Zoom in, click one, and it gets circled and counted. You win at 67 / 67.</p><h2 class=\"bb_tag\" >What's in it</h2><ul class=\"bb_ul\"><li>One big hand-drawn meme town to search</li><li>67 hidden 67s - and no other number</li><li>Drag, scroll and zoom with mouse, keys or touch</li><li>Every 67 you find stays marked</li><li>A hint button when you are stuck</li><li>A pink-and-green menu with a 6 and a 7 that shake on their own</li><li>Windowed or fullscreen, volume from 0 to 67</li><li>100 Steam achievements: one for each 67, plus playtime from 1 minute to 2 hours</li></ul><h2 class=\"bb_tag\" >Find all 67.</h2>",
+        "short_description": "Meme Town is hiding 67 hidden 67s. Search one giant hand-drawn picture full of shops, cats and chaos, zoom in on the tiny ones and click every 67 you spot. Some are out in the open, most are not. Find all 67.",
+        "supported_languages": "English, French, Italian, German, Spanish - Spain, Arabic, Portuguese - Brazil, Bulgarian, Traditional Chinese, Simplified Chinese, Danish, Finnish, Greek, Indonesian, Japanese, Korean, Malay, Dutch, Norwegian, Polish, Portuguese - Portugal, Romanian, Russian, Swedish, Spanish - Latin America, Thai, Czech, Turkish, Ukrainian, Hungarian, Vietnamese, Afrikaans, Albanian, Amharic, Armenian, Azerbaijani, Assamese, Basque, Belarusian, Bangla, Bosnian, Cherokee, Dari, Estonian, Filipino, Galician, Georgian, Gujarati, Hausa, Hebrew, Hindi, Igbo, Irish, Icelandic, Kannada, Kazakh, Catalan, Quechua, Khmer, Kinyarwanda, Kyrgyz, Konkani, Croatian, K'iche', Latvian, Lithuanian, Luxembourgish, Malayalam, Maltese, Maori, Marathi, Macedonian, Mongolian, Nepali, Odia, Punjabi (Gurmukhi), Punjabi (Shahmukhi), Persian, Scots, Serbian, Sindhi, Sinhala, Slovak, Slovenian, Sorani, Sotho, Swahili, Tajik, Tamil, Tatar, Telugu, Tigrinya, Tswana, Turkmen, Uyghur, Urdu, Uzbek, Valencian, Welsh, Wolof, Yoruba, Zulu, Xhosa",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399160/fd375b7c3cf848287fab837f19e8cc490f1a1782/header.jpg?t=1796214955",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399160/5d25c4c0e8732696716bad4d499f7d9dc6556c70/capsule_231x87.jpg?t=1796214955",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5399160/5d25c4c0e8732696716bad4d499f7d9dc6556c70/capsule_184x69.jpg?t=1796214955",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> 2 Ghz Dual Core<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>Graphics:</strong> Any<br></li><li><strong>Storage:</strong> 500 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 11<br></li><li><strong>Processor:</strong> 4 Ghz Dual Core<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>Graphics:</strong> Any<br></li><li><strong>Storage:</strong> 750 MB available space</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS 10.13 High Sierra<br></li><li><strong>Processor:</strong> Intel Core i5 (2014+) or Apple M1<br></li><li><strong>Memory:</strong> 2 GB RAM<br></li><li><strong>Storage:</strong> 1 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> macOS 11.0 Big Sur<br></li><li><strong>Processor:</strong> Apple Silicon M1 or better<br></li><li><strong>Memory:</strong> 2 GB RAM<br></li><li><strong>Storage:</strong> 1 GB available space</li></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Linux<br></li><li><strong>Processor:</strong> Intel i3 Dual Core 2nd Gen+<br></li><li><strong>Memory:</strong> 2 GB RAM<br></li><li><strong>Graphics:</strong> any<br></li><li><strong>Storage:</strong> 750 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Linux<br></li><li><strong>Processor:</strong>  Intel i5 5500<br></li><li><strong>Memory:</strong> 3 GB RAM<br></li><li><strong>Graphics:</strong> any<br></li><li><strong>Storage:</strong> 750 MB available space</li></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 99,
+          "final": 99,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$0.99"
+        },
+        "genres": [
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Oct 27, 2026"
+        }
+      }
+    }
+  }
+}

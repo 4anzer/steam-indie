@@ -1,0 +1,61 @@
+{
+  "retrieved": "2026-12-14T06:27:34.897462+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=2373850&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "2373850": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Bullet Hell Monday: Black",
+        "steam_appid": 2373850,
+        "required_age": 0,
+        "is_free": false,
+        "dlc": [
+          2376520
+        ],
+        "detailed_description": "&quot;Bullet Hell Monday: Black&quot;: Dazzling Barrages, to the Ultimate Battlefield - The Fateful Monday, the Black Challenge Begins.<br><br>As the sequel to &quot;Bullet Hell Monday,&quot; &quot;Bullet Hell Monday: Black&quot; offers an exciting experience for players seeking advanced skills and intricate strategies. With six ship types, each boasting unique shots and bombs, the battle comes to life. Furthermore, six special weapons have been added as a common system.<br><br>In &quot;Bullet Hell Monday: Black,&quot; six special weapons (SP) expand the tactical possibilities for players. Each SP can be used and deployed tactically depending on the situation.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373850/extras/ecff979343f7ae4e84484cd4a51ceb68.avif?t=1682296255\" width=319 height=213 /></span><br>- Homing Laser: Automatically targets enemies with lasers that inflict damage.<br>- Blade: Delivers slashing attacks at close range, capable of cutting through bullet patterns.<br>- Spark: Powers up your ship.<br>- Decoy: Generates a virtual ship that distracts enemies.<br>- Time: Slows down the speed of enemies and bullet patterns.<br>- Barrier: Creates a barrier that neutralizes bullet patterns within its range.<br><br>The game features three playable modes: Black Mode, Original Mode, and Extra Mode. Black Mode offers high-difficulty arcade-style stages with four difficulty settings from EASY to HEAVEN. In Original Mode, you can enjoy the stages from the previous installment.<br><br>Extra Mode is a special mode where you challenge yourself with only one life, and the difficulty increases the longer you survive. Several stages with different rules are prepared, providing a tough challenge that doesn't end until your ship falls.<br><br>The game supports controllers, mouse+keyboard, and keyboard, allowing you to choose according to your preference. With online rankings, you can compete with players worldwide and hone your skills. Additionally, the local replay feature lets you review your own play. The game also supports vertical screen orientation, so you can enjoy immersive gameplay.<br><br>Put your skills and passion to the test in &quot;Bullet Hell Monday: Black&quot; and triumph over the ultimate challenge.",
+        "about_the_game": "&quot;Bullet Hell Monday: Black&quot;: Dazzling Barrages, to the Ultimate Battlefield - The Fateful Monday, the Black Challenge Begins.<br><br>As the sequel to &quot;Bullet Hell Monday,&quot; &quot;Bullet Hell Monday: Black&quot; offers an exciting experience for players seeking advanced skills and intricate strategies. With six ship types, each boasting unique shots and bombs, the battle comes to life. Furthermore, six special weapons have been added as a common system.<br><br>In &quot;Bullet Hell Monday: Black,&quot; six special weapons (SP) expand the tactical possibilities for players. Each SP can be used and deployed tactically depending on the situation.<br><br><span class=\"bb_img_ctn\"><img class=\"bb_img\" src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373850/extras/ecff979343f7ae4e84484cd4a51ceb68.avif?t=1682296255\" width=319 height=213 /></span><br>- Homing Laser: Automatically targets enemies with lasers that inflict damage.<br>- Blade: Delivers slashing attacks at close range, capable of cutting through bullet patterns.<br>- Spark: Powers up your ship.<br>- Decoy: Generates a virtual ship that distracts enemies.<br>- Time: Slows down the speed of enemies and bullet patterns.<br>- Barrier: Creates a barrier that neutralizes bullet patterns within its range.<br><br>The game features three playable modes: Black Mode, Original Mode, and Extra Mode. Black Mode offers high-difficulty arcade-style stages with four difficulty settings from EASY to HEAVEN. In Original Mode, you can enjoy the stages from the previous installment.<br><br>Extra Mode is a special mode where you challenge yourself with only one life, and the difficulty increases the longer you survive. Several stages with different rules are prepared, providing a tough challenge that doesn't end until your ship falls.<br><br>The game supports controllers, mouse+keyboard, and keyboard, allowing you to choose according to your preference. With online rankings, you can compete with players worldwide and hone your skills. Additionally, the local replay feature lets you review your own play. The game also supports vertical screen orientation, so you can enjoy immersive gameplay.<br><br>Put your skills and passion to the test in &quot;Bullet Hell Monday: Black&quot; and triumph over the ultimate challenge.",
+        "short_description": "This is a high-difficulty bullet hell shooting game and a sequel to &quot;Bullet Hell Monday.&quot; It offers an exciting experience for players who demand advanced skills and precise strategies. As a common system, six types of special weapons are equipped, expanding the player's tactical range.",
+        "supported_languages": "English, Japanese",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373850/header.jpg?t=1682296255",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373850/capsule_231x87.jpg?t=1682296255",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2373850/capsule_184x69.jpg?t=1682296255",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10, 11<br></li><li><strong>Processor:</strong> Intel Core i3 2GHz<br></li><li><strong>Memory:</strong> 1 GB RAM<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Storage:</strong> 300 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 899,
+          "final": 899,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$8.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Apr 23, 2023"
+        }
+      }
+    }
+  }
+}

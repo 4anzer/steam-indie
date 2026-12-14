@@ -1,0 +1,26 @@
+{
+  "retrieved": "2026-12-14T06:26:01.989278+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=3898810",
+  "data": {
+    "appid": 3898810,
+    "name": "Current",
+    "developer": "Joowon Jun, Mattes Clarke, Neal William Sheehan, Stoshu",
+    "publisher": "Virtual Crux",
+    "score_rank": "",
+    "positive": 0,
+    "negative": 0,
+    "userscore": 0,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "599",
+    "initialprice": "599",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English",
+    "genre": "Action, Indie, Racing",
+    "tags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "retrieved": "2026-12-14T06:27:27.705265+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=664160",
+  "data": {
+    "appid": 664160,
+    "name": "Shn!p",
+    "developer": "Martin Knopf",
+    "publisher": "Martin Knopf",
+    "score_rank": 100,
+    "positive": 5,
+    "negative": 0,
+    "userscore": 100,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "199",
+    "initialprice": "199",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Russian, Simplified Chinese, Traditional Chinese",
+    "genre": "Casual, Indie",
+    "tags": {
+      "Indie": 32,
+      "Casual": 31,
+      "Puzzle": 13
+    }
+  }
+}

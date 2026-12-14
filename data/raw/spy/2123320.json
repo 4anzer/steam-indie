@@ -1,0 +1,33 @@
+{
+  "retrieved": "2026-12-14T06:26:37.678334+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=2123320",
+  "data": {
+    "appid": 2123320,
+    "name": "ClearIt 13",
+    "developer": "Itera Laboratories",
+    "publisher": "HH-Games",
+    "score_rank": "",
+    "positive": 9,
+    "negative": 2,
+    "userscore": 0,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "799",
+    "initialprice": "799",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English",
+    "genre": "Casual, Indie",
+    "tags": {
+      "Casual": 61,
+      "Match 3": 35,
+      "Puzzle": 32,
+      "Board Game": 29,
+      "Singleplayer": 26,
+      "Indie": 20
+    }
+  }
+}

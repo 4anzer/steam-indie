@@ -1,0 +1,59 @@
+{
+  "retrieved": "2026-12-14T06:27:24.902136+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=659630&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "659630": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Tiny Toyfare",
+        "steam_appid": 659630,
+        "required_age": 0,
+        "is_free": true,
+        "controller_support": "full",
+        "detailed_description": "In the comfort of their home, two young siblings challenge each other to a toy battle. One controls a collection of dinosaurs while the other controls an army of stuffed animals. As they begin to play, their imagination takes over and the toys come to life! The dinosaurs try to steal the stuffed animals’ candy but the animals retaliate with strategic maneuvers and emplacements to protect what is rightfully theirs. The battle ensues as the animals and dinosaurs struggle to defeat one another, moving all around the house to gain the advantage. In the end, only one side will prevail and achieve sweet victory.<h2 class=\"bb_tag\" >Features</h2><br><strong>Imaginative Locals</strong>: The ordinary becomes the extraordinary when seen through the eyes of a child at play!<br><br><strong>Tools of Destruction</strong>: Choose from three powerful towers to defend your candy from the incoming Dino horde!<br><br><strong>Adorable Troops</strong>: Use your stuffed animal squadrons to protect your towers and thin out the enemy forces!<br><br><strong>Awesome Powers</strong>: Clear out massive swaths of enemies with devastating Commander Abilities, create a new ice age, or blast them away with the Ball and Jacks!<br><br><strong>Twitch Action</strong>: Control your towers for a massive boost of power and precision, but be careful, they'll have to cool down after use!<br><br><strong>Deep Strategy</strong>: Plan your defenses and bolster your troops, all to get ready for the fight of your childhood!",
+        "about_the_game": "In the comfort of their home, two young siblings challenge each other to a toy battle. One controls a collection of dinosaurs while the other controls an army of stuffed animals. As they begin to play, their imagination takes over and the toys come to life! The dinosaurs try to steal the stuffed animals’ candy but the animals retaliate with strategic maneuvers and emplacements to protect what is rightfully theirs. The battle ensues as the animals and dinosaurs struggle to defeat one another, moving all around the house to gain the advantage. In the end, only one side will prevail and achieve sweet victory.<h2 class=\"bb_tag\" >Features</h2><br><strong>Imaginative Locals</strong>: The ordinary becomes the extraordinary when seen through the eyes of a child at play!<br><br><strong>Tools of Destruction</strong>: Choose from three powerful towers to defend your candy from the incoming Dino horde!<br><br><strong>Adorable Troops</strong>: Use your stuffed animal squadrons to protect your towers and thin out the enemy forces!<br><br><strong>Awesome Powers</strong>: Clear out massive swaths of enemies with devastating Commander Abilities, create a new ice age, or blast them away with the Ball and Jacks!<br><br><strong>Twitch Action</strong>: Control your towers for a massive boost of power and precision, but be careful, they'll have to cool down after use!<br><br><strong>Deep Strategy</strong>: Plan your defenses and bolster your troops, all to get ready for the fight of your childhood!",
+        "short_description": "Tiny Toyfare is a Tower Defense/FPS hybrid with a focus on strategic calm followed by twitch action. Construct powerful towers, recruit adorable squads and fight off the Dino invasion!",
+        "supported_languages": "English<strong>*</strong><br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/659630/header.jpg?t=1508342308",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/659630/capsule_231x87.jpg?t=1508342308",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/659630/capsule_184x69.jpg?t=1508342308",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64-bit Windows 10<br></li><li><strong>Processor:</strong> Intel i7-3630 @ 2.40 GHz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nividia GeForce GTX 670<br></li><li><strong>Storage:</strong> 3 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> 64-bit Windows 10<br></li><li><strong>Processor:</strong> Intel i7-6700 @ 4.00 GHz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> Nividia GeForce GTX 1070<br></li><li><strong>Storage:</strong> 3 GB available space</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "37",
+            "description": "Free To Play"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Oct 18, 2017"
+        }
+      }
+    }
+  }
+}

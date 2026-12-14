@@ -1,0 +1,56 @@
+{
+  "retrieved": "2026-12-14T06:26:47.376208+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=4360820&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "4360820": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Quasicrystals",
+        "steam_appid": 4360820,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" >Quasicrystals is a tile clearing puzzle game that offers four distinct levels of varying difficulty. That hardest tiling is the namesake of this game as it is made using a mathematical concept called Penrose tiling, which can manifest in a crystaline stucture of atoms called a quasicrystal.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The game generates a random array for bombs for the tile pattern chosen and your goal is to clear all the safe tile and flag all the bombs. You will use the numbers present which represent how many nearby bombs, to determine which tiles are safe or are bombs!</p>",
+        "about_the_game": "<p class=\"bb_paragraph\" >Quasicrystals is a tile clearing puzzle game that offers four distinct levels of varying difficulty. That hardest tiling is the namesake of this game as it is made using a mathematical concept called Penrose tiling, which can manifest in a crystaline stucture of atoms called a quasicrystal.</p><p class=\"bb_paragraph\" ></p><p class=\"bb_paragraph\" >The game generates a random array for bombs for the tile pattern chosen and your goal is to clear all the safe tile and flag all the bombs. You will use the numbers present which represent how many nearby bombs, to determine which tiles are safe or are bombs!</p>",
+        "short_description": "Quasicrystals is a tile clearing puzzle game that offers four distinct levels of varying difficulty.",
+        "supported_languages": "English",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4360820/c20a22dfb4d8da456c3f2a8731876066b5400fed/header.jpg?t=1770997319",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4360820/cbbed407cf9780f9033c0c3ea551d2db82c17a66/capsule_231x87.jpg?t=1770997319",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4360820/cbbed407cf9780f9033c0c3ea551d2db82c17a66/capsule_184x69.jpg?t=1770997319",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li><strong>OS:</strong> Windows 10 or later<br></li><li><strong>Storage:</strong> 50 MB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li><strong>Additional Notes:</strong> 1920 x 1080 Monitor or bigger</li></ul>"
+        },
+        "mac_requirements": [],
+        "linux_requirements": [],
+        "price_overview": {
+          "currency": "USD",
+          "initial": 199,
+          "final": 199,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$1.99"
+        },
+        "genres": [
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Feb 13, 2026"
+        }
+      }
+    }
+  }
+}

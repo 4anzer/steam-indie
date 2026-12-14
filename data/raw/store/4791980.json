@@ -1,0 +1,77 @@
+{
+  "retrieved": "2026-12-14T06:27:32.397029+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=4791980&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "4791980": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "SCREAM NOTE",
+        "steam_appid": 4791980,
+        "required_age": 0,
+        "is_free": false,
+        "dlc": [
+          4997270
+        ],
+        "detailed_description": "<h2 class=\"bb_tag\" ><strong><u>Jumpscare your friends! 2-8+ players.</u></strong><br><strong>If you write your friend's name on a page, the monster jumpscares them and they scream.</strong>    <br><strong>Co-op comedy horror where you and your friends are trapped in a haunted neighborhood house. </strong><br><strong>Can you reach the exit together, or will you scare each other out?</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Use a Scream Note on a friend by writing their username - and the monster carries it out.</strong><br><u><strong>They get jumpscared. And they'll scream, guaranteed.</strong></u></p></li><li><p class=\"bb_paragraph\" >The only true friendship test game on Steam. 2-8+ players.</p></li><li><p class=\"bb_paragraph\" ><strong>Work with your friends to escape the haunted house together</strong>...<br><u><strong>If you can manage to cooperate and not jumpscare each other out.</strong></u></p></li><li><p class=\"bb_paragraph\" >You climb the haunted house to search for the exit, but you end up finding cursed pages left by the demons who don't want you out.</p></li><li><p class=\"bb_paragraph\" ><strong><u>Over 222+ unique jumpscares, each one crazier than the last.</u></strong><br>Really, we put the craziest &amp; most unexpected jumpscares in this game, even ones that reach into your PC (optional).<strong><u> </u></strong></p></li><li><p class=\"bb_paragraph\" >You'll all decide that you want to try to reach the exit together tonight, but at the last moment someone will pull a jumpscare ruining everything, and you'll be falling off a bridge 5 floors down.</p></li><li><p class=\"bb_paragraph\" ><i>This game was specifically designed so when you use a Scream Note on your friend, they scream. Not a fake streamer horror scream, I mean, they are really, going to scream, guaranteed - more than any other game on Steam. The jumpscares don't rely on horror. They rely on your friend being the one who just made you lose your spot from the exit.</i></p></li><li><p class=\"bb_paragraph\" >Streamer mode included (1-8 players, viewers jumpscare you with twitch points / donations / subs / bits).<br><i>Triples your average stream revenue based on real-streamers data.</i></p></li></ul>",
+        "about_the_game": "<h2 class=\"bb_tag\" ><strong><u>Jumpscare your friends! 2-8+ players.</u></strong><br><strong>If you write your friend's name on a page, the monster jumpscares them and they scream.</strong>    <br><strong>Co-op comedy horror where you and your friends are trapped in a haunted neighborhood house. </strong><br><strong>Can you reach the exit together, or will you scare each other out?</strong></h2><ul class=\"bb_ul\"><li><p class=\"bb_paragraph\" ><strong>Use a Scream Note on a friend by writing their username - and the monster carries it out.</strong><br><u><strong>They get jumpscared. And they'll scream, guaranteed.</strong></u></p></li><li><p class=\"bb_paragraph\" >The only true friendship test game on Steam. 2-8+ players.</p></li><li><p class=\"bb_paragraph\" ><strong>Work with your friends to escape the haunted house together</strong>...<br><u><strong>If you can manage to cooperate and not jumpscare each other out.</strong></u></p></li><li><p class=\"bb_paragraph\" >You climb the haunted house to search for the exit, but you end up finding cursed pages left by the demons who don't want you out.</p></li><li><p class=\"bb_paragraph\" ><strong><u>Over 222+ unique jumpscares, each one crazier than the last.</u></strong><br>Really, we put the craziest &amp; most unexpected jumpscares in this game, even ones that reach into your PC (optional).<strong><u> </u></strong></p></li><li><p class=\"bb_paragraph\" >You'll all decide that you want to try to reach the exit together tonight, but at the last moment someone will pull a jumpscare ruining everything, and you'll be falling off a bridge 5 floors down.</p></li><li><p class=\"bb_paragraph\" ><i>This game was specifically designed so when you use a Scream Note on your friend, they scream. Not a fake streamer horror scream, I mean, they are really, going to scream, guaranteed - more than any other game on Steam. The jumpscares don't rely on horror. They rely on your friend being the one who just made you lose your spot from the exit.</i></p></li><li><p class=\"bb_paragraph\" >Streamer mode included (1-8 players, viewers jumpscare you with twitch points / donations / subs / bits).<br><i>Triples your average stream revenue based on real-streamers data.</i></p></li></ul>",
+        "short_description": "Jumpscare your friends. If you write your friend's name on a page, the monster jumpscares them and they scream. Co-op comedy horror where you and your friends are trapped in a haunted neighborhood house. Can you reach the exit together, or will you scare each other out? 222 unique, crazy jumpscares!",
+        "supported_languages": "English, French, Italian, German, Spanish - Spain, Japanese, Korean, Portuguese - Brazil, Russian, Simplified Chinese",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791980/d3f8cf7b280f38d2df4d5728db2399d8d8e639c0/header.jpg?t=1785259790",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791980/883efe5344e8c8d58bb6543f953d157df5e20461/capsule_231x87.jpg?t=1785259790",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4791980/883efe5344e8c8d58bb6543f953d157df5e20461/capsule_184x69.jpg?t=1785259790",
+        "website": "https://www.tbjbu2.com/",
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10+<br></li><li><strong>Processor:</strong> Intel Core i5-7400 @ 3.3 GHz or AMD Ryzen 3 3300X<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1050-TI or AMD Radeon RX 5500 XT<br></li><li><strong>Storage:</strong> 10 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 799,
+          "final": 799,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$7.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "4",
+            "description": "Casual"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "3",
+            "description": "RPG"
+          },
+          {
+            "id": "28",
+            "description": "Simulation"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Jul 28, 2026"
+        }
+      }
+    }
+  }
+}

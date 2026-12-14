@@ -1,0 +1,62 @@
+{
+  "retrieved": "2026-12-14T06:26:04.905799+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=3663980&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "3663980": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "Pogo Stick: Ultimate Challenge",
+        "steam_appid": 3663980,
+        "required_age": 0,
+        "is_free": false,
+        "detailed_description": "<p class=\"bb_paragraph\" ><strong>Welcome to a game that won’t go easy on you.</strong></p><p class=\"bb_paragraph\" >You’re a bald guy with a pogo stick and a set of questionable life choices.<br>Armed with stubbornness and optimism that fades faster than your progress.</p><p class=\"bb_paragraph\" >This is a climb where every mistake is a ticket back down.<br>And if you fall — don’t worry, the mountain isn’t going anywhere.<br>It patiently waits to greet you at the bottom again.</p><p class=\"bb_paragraph\" >🖱 <strong>Control</strong></p><p class=\"bb_paragraph\" >• Fully mouse-based. <br>• It’s convenient until the moment you realize the mouse is your biggest enemy. <br>• Wrong angle — you fall. <br>• Hand twitched — you fall. <br>• Thought about food — still fall. <br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/ea7b7b6380b39ccbf5988b516fcd9708.poster.avif?t=1764316289\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/ea7b7b6380b39ccbf5988b516fcd9708.webm?t=1764316289\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/ea7b7b6380b39ccbf5988b516fcd9708.mp4?t=1764316289\" type=\"video/mp4\"></video></span>⚙ <strong>Features </strong></p><p class=\"bb_paragraph\" >• 🧠 <strong>Skill growth</strong> — the game doesn’t get easier; you just get used to the suffering. <br>• ⛰ <strong>A route full of surprises</strong> — sometimes pleasant, usually not. <br>• 😤 <strong>Physics</strong> that work perfectly… until they start working against you. <br>• 🎢 <strong>Emotional rollercoaster</strong> — every climb is triumph, every fall is philosophy.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/0473a839ebfdacc2593a3258c3884139.poster.avif?t=1764316289\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/0473a839ebfdacc2593a3258c3884139.webm?t=1764316289\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/0473a839ebfdacc2593a3258c3884139.mp4?t=1764316289\" type=\"video/mp4\"></video></span>🧑‍🤝‍🧑 <strong>Multiplayer (even worse)</strong><br><br>If you want to feel true disappointment in humanity — invite your friends. <br>👥 Up to 4 players, each guaranteed to ruin your jump. <br>🌀 Two skills: <br>• <strong>Pull</strong> — drag a friend closer so you both fall together. <br>• <strong>Push</strong> — launch your buddy into orbit so he can rethink his life mid-air.</p><p class=\"bb_paragraph\" >The multiplayer atmosphere is always friendly.<br>Well… <i>in theory.</i></p><p class=\"bb_paragraph\" >🎯 <strong>Goal</strong><br><br>Your goal is simple: <strong>climb.</strong></p><p class=\"bb_paragraph\" >🔥 <strong>Main Question</strong><br><br><strong>Will you reach the top?</strong></p>",
+        "about_the_game": "<p class=\"bb_paragraph\" ><strong>Welcome to a game that won’t go easy on you.</strong></p><p class=\"bb_paragraph\" >You’re a bald guy with a pogo stick and a set of questionable life choices.<br>Armed with stubbornness and optimism that fades faster than your progress.</p><p class=\"bb_paragraph\" >This is a climb where every mistake is a ticket back down.<br>And if you fall — don’t worry, the mountain isn’t going anywhere.<br>It patiently waits to greet you at the bottom again.</p><p class=\"bb_paragraph\" >🖱 <strong>Control</strong></p><p class=\"bb_paragraph\" >• Fully mouse-based. <br>• It’s convenient until the moment you realize the mouse is your biggest enemy. <br>• Wrong angle — you fall. <br>• Hand twitched — you fall. <br>• Thought about food — still fall. <br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/ea7b7b6380b39ccbf5988b516fcd9708.poster.avif?t=1764316289\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/ea7b7b6380b39ccbf5988b516fcd9708.webm?t=1764316289\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/ea7b7b6380b39ccbf5988b516fcd9708.mp4?t=1764316289\" type=\"video/mp4\"></video></span>⚙ <strong>Features </strong></p><p class=\"bb_paragraph\" >• 🧠 <strong>Skill growth</strong> — the game doesn’t get easier; you just get used to the suffering. <br>• ⛰ <strong>A route full of surprises</strong> — sometimes pleasant, usually not. <br>• 😤 <strong>Physics</strong> that work perfectly… until they start working against you. <br>• 🎢 <strong>Emotional rollercoaster</strong> — every climb is triumph, every fall is philosophy.</p><p class=\"bb_paragraph\" ><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/0473a839ebfdacc2593a3258c3884139.poster.avif?t=1764316289\" width=1170 height=658 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/0473a839ebfdacc2593a3258c3884139.webm?t=1764316289\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/extras/0473a839ebfdacc2593a3258c3884139.mp4?t=1764316289\" type=\"video/mp4\"></video></span>🧑‍🤝‍🧑 <strong>Multiplayer (even worse)</strong><br><br>If you want to feel true disappointment in humanity — invite your friends. <br>👥 Up to 4 players, each guaranteed to ruin your jump. <br>🌀 Two skills: <br>• <strong>Pull</strong> — drag a friend closer so you both fall together. <br>• <strong>Push</strong> — launch your buddy into orbit so he can rethink his life mid-air.</p><p class=\"bb_paragraph\" >The multiplayer atmosphere is always friendly.<br>Well… <i>in theory.</i></p><p class=\"bb_paragraph\" >🎯 <strong>Goal</strong><br><br>Your goal is simple: <strong>climb.</strong></p><p class=\"bb_paragraph\" >🔥 <strong>Main Question</strong><br><br><strong>Will you reach the top?</strong></p>",
+        "short_description": "A game that doesn’t believe in you — it tests your patience, stubbornness, and whether you can climb to the top. Think you can?",
+        "supported_languages": "English, Spanish - Spain, Simplified Chinese, Korean, Russian, Japanese, French, German, Portuguese - Brazil",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/ff0f76de2e96de0704a77851662f77f3ee53757b/header.jpg?t=1764316289",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/df632b67fde828d2f6d56b827cfe0e30b7c62d9d/capsule_231x87.jpg?t=1764316289",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3663980/df632b67fde828d2f6d56b827cfe0e30b7c62d9d/capsule_184x69.jpg?t=1764316289",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10 64-bit<br></li><li><strong>Processor:</strong> Intel Core i5-4460 or AMD Ryzen 3 1200<br></li><li><strong>Memory:</strong> 6 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 960 or AMD Radeon R9 380<br></li><li><strong>DirectX:</strong> Version 11<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10/11<br></li><li><strong>Processor:</strong> AMD Ryzen 7 4800HS or Intel Core i5-11400<br></li><li><strong>Memory:</strong> 16 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 1660 or better<br></li><li><strong>DirectX:</strong> Version 12<br></li><li><strong>Network:</strong> Broadband Internet connection<br></li><li><strong>Storage:</strong> 4 GB available space</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "price_overview": {
+          "currency": "USD",
+          "initial": 399,
+          "final": 399,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$3.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "25",
+            "description": "Adventure"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "May 2, 2025"
+        }
+      }
+    }
+  }
+}

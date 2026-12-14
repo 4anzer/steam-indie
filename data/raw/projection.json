@@ -1,0 +1,20 @@
+{
+  "sha256": "34433ccc9cc27f564c182a03e3c7b01439bd3164e5095be688aebfd02bcf4012",
+  "zip": "950e99b34de351b5411e3dfdbd307338b6abac88e40b96125de9626769376aca",
+  "rows": 155369,
+  "columns": {
+    "AppID": "appid",
+    "Name": "name",
+    "Release date": "date_text",
+    "Estimated owners": "owner_text",
+    "Price": "price",
+    "Initial price": "initial",
+    "Metacritic score": "meta",
+    "Positive": "positive",
+    "Negative": "negative",
+    "Average playtime forever": "playtime",
+    "Genres": "genre_text",
+    "Tags": "tag_text",
+    "Last updated": "updated"
+  }
+}

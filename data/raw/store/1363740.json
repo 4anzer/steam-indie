@@ -1,0 +1,67 @@
+{
+  "retrieved": "2026-12-14T06:27:04.937070+00:00",
+  "url": "https://store.steampowered.com/api/appdetails?appids=1363740&cc=us&l=english&filters=basic%2Crelease_date%2Cgenres%2Cprice_overview%2Cmetacritic",
+  "data": {
+    "1363740": {
+      "success": true,
+      "data": {
+        "type": "game",
+        "name": "The Troop",
+        "steam_appid": 1363740,
+        "required_age": 0,
+        "is_free": false,
+        "dlc": [
+          2802940,
+          3787500
+        ],
+        "detailed_description": "On the morning of the 6th June 1944 the Western Allies began the largest seaborne invasion in the history of warfare.  D-Day would mark the start of a vicious campaign to wrestle North West Europe from German control. The following months would see the ancient fields, farms and villages serve as a battleground for new, lethal weapons that would become legendary.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/3392349b38f1d7f032e122c1fbcb1e76.poster.avif?t=1787669083\" width=600 height=198 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/3392349b38f1d7f032e122c1fbcb1e76.webm?t=1787669083\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/3392349b38f1d7f032e122c1fbcb1e76.mp4?t=1787669083\" type=\"video/mp4\"></video></span><br><br>The Troop follows the campaign of British and Canadian forces as they face the German Heer and SS in Normandy. Take command of infantry, motorised and armoured units in desperate tactical turn-based combat against an AI opponent that is challenging and unpredictable, but fair and fallible.  Play as British/Canadian or German forces across over 30 maps and 4 play modes.<br><br>Simple, complete control - The Troop embraces the best traditions of classic tabletop war gaming combined with the interactivity and excitement the digital format affords.  You have complete control over your units' actions; tanks will not expose their weak side armour with unexpected pathing, hidden guns will not reveal their positions by firing prematurely, infantry will not flee inexplicably when victory is a few heroic paces away.  You are free to take your time... but any mistakes are yours and yours alone.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/6054b419d738ca4ec7c3146d98afac14.poster.avif?t=1787669083\" width=600 height=224 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/6054b419d738ca4ec7c3146d98afac14.webm?t=1787669083\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/6054b419d738ca4ec7c3146d98afac14.mp4?t=1787669083\" type=\"video/mp4\"></video></span><br><br>Your AI opponent has no special knowledge and is subject to all the same rules and restrictions as you.  The enemy has no fixed plan and will vary deployment and tactics with each replay.<br><br><strong>Story mode</strong><br>Follow the narrative of the campaign from D-Day, playing as a range of different units (Commonwealth and German) in different situations as history plays out across Normandy.<br><br><strong>Skirmish mode</strong><br>Choose your scenario, choose your side, choose your force, set your enemy restrictions... Play.  What will the enemy bring to the fight and what tactics will they use? You'll have to wait and see, but it will not be the same as last time!  Endless replayability.<br><br><strong>Campaign</strong><br>Take command of a persistent force across a series of linked, historically-inspired scenarios. Losses are permanent but units that survive multiple deployments gain experience and effectiveness.  4 campaigns are available:  8th Armoured Brigade, 21st Panzer Division, 31st Tank Brigade, SS Panzer Division.<br><br><strong>Battlegroup</strong><br>A dynamic, 5-9 mission operation played with a randomised, persistent player force.<br><br>Choose your difficulty, play as you want - The Troop does not have one difficulty setting. Instead players can control a variety of features, rules and information settings to tailor their gameplay experience for the most enjoyable challenge.<br><br>A game, not a simulation - The Troop is born from a life long passion for WW2 history and turn-based games. Our aim is to give a little glimpse of that history through an enjoyable challenge. The events depicted are set in the broad reality of the historical campaigns, the missions themselves however are fictional and geared towards an enjoyable challenge rather than a strict depiction of history. We hope only to do justice to the spirit of those countless memoirs and after action reports that survive and continue to fascinate us.",
+        "about_the_game": "On the morning of the 6th June 1944 the Western Allies began the largest seaborne invasion in the history of warfare.  D-Day would mark the start of a vicious campaign to wrestle North West Europe from German control. The following months would see the ancient fields, farms and villages serve as a battleground for new, lethal weapons that would become legendary.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/3392349b38f1d7f032e122c1fbcb1e76.poster.avif?t=1787669083\" width=600 height=198 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/3392349b38f1d7f032e122c1fbcb1e76.webm?t=1787669083\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/3392349b38f1d7f032e122c1fbcb1e76.mp4?t=1787669083\" type=\"video/mp4\"></video></span><br><br>The Troop follows the campaign of British and Canadian forces as they face the German Heer and SS in Normandy. Take command of infantry, motorised and armoured units in desperate tactical turn-based combat against an AI opponent that is challenging and unpredictable, but fair and fallible.  Play as British/Canadian or German forces across over 30 maps and 4 play modes.<br><br>Simple, complete control - The Troop embraces the best traditions of classic tabletop war gaming combined with the interactivity and excitement the digital format affords.  You have complete control over your units' actions; tanks will not expose their weak side armour with unexpected pathing, hidden guns will not reveal their positions by firing prematurely, infantry will not flee inexplicably when victory is a few heroic paces away.  You are free to take your time... but any mistakes are yours and yours alone.<br><br><span class=\"bb_img_ctn\"><video class=\"bb_img\" autoplay muted loop playsinline poster=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/6054b419d738ca4ec7c3146d98afac14.poster.avif?t=1787669083\" width=600 height=224 ><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/6054b419d738ca4ec7c3146d98afac14.webm?t=1787669083\" type=\"video/webm; codecs=vp9\"><source src=\"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/extras/6054b419d738ca4ec7c3146d98afac14.mp4?t=1787669083\" type=\"video/mp4\"></video></span><br><br>Your AI opponent has no special knowledge and is subject to all the same rules and restrictions as you.  The enemy has no fixed plan and will vary deployment and tactics with each replay.<br><br><strong>Story mode</strong><br>Follow the narrative of the campaign from D-Day, playing as a range of different units (Commonwealth and German) in different situations as history plays out across Normandy.<br><br><strong>Skirmish mode</strong><br>Choose your scenario, choose your side, choose your force, set your enemy restrictions... Play.  What will the enemy bring to the fight and what tactics will they use? You'll have to wait and see, but it will not be the same as last time!  Endless replayability.<br><br><strong>Campaign</strong><br>Take command of a persistent force across a series of linked, historically-inspired scenarios. Losses are permanent but units that survive multiple deployments gain experience and effectiveness.  4 campaigns are available:  8th Armoured Brigade, 21st Panzer Division, 31st Tank Brigade, SS Panzer Division.<br><br><strong>Battlegroup</strong><br>A dynamic, 5-9 mission operation played with a randomised, persistent player force.<br><br>Choose your difficulty, play as you want - The Troop does not have one difficulty setting. Instead players can control a variety of features, rules and information settings to tailor their gameplay experience for the most enjoyable challenge.<br><br>A game, not a simulation - The Troop is born from a life long passion for WW2 history and turn-based games. Our aim is to give a little glimpse of that history through an enjoyable challenge. The events depicted are set in the broad reality of the historical campaigns, the missions themselves however are fictional and geared towards an enjoyable challenge rather than a strict depiction of history. We hope only to do justice to the spirit of those countless memoirs and after action reports that survive and continue to fascinate us.",
+        "short_description": "The Troop is a turn-based, platoon-level tactical game set in WW2. From the early hours of D-Day to Falaise, play as British and Canadian or German forces in desperate fighting across Normandy.",
+        "supported_languages": "English<strong>*</strong>, German, French, Italian, Spanish - Spain, Portuguese - Brazil, Portuguese - Portugal, Russian, Spanish - Latin America, Simplified Chinese<br><strong>*</strong>languages with full audio support",
+        "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/header.jpg?t=1787669083",
+        "capsule_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/capsule_231x87.jpg?t=1787669083",
+        "capsule_imagev5": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1363740/capsule_184x69.jpg?t=1787669083",
+        "website": null,
+        "pc_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>OS:</strong> Windows 10<br></li><li><strong>Processor:</strong> Intel(R) Core(TM) i5-2500K CPU @ 3.30GHz  3.70 GHz<br></li><li><strong>Memory:</strong> 8 GB RAM<br></li><li><strong>Graphics:</strong> NVIDIA GeForce GTX 560<br></li><li><strong>Storage:</strong> 8 GB available space</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires a 64-bit processor and operating system<br></li><li><strong>Additional Notes:</strong> SSD drive recommended to avoid potentially long load times.</li></ul>"
+        },
+        "mac_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"><li>Requires an Apple processor<br></li><li><strong>OS:</strong> macOS Monterey<br></li><li><strong>Processor:</strong> Apple M1<br></li><li><strong>Memory:</strong> 16 GB RAM</li></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"><li>Requires an Apple processor<br></li><li><strong>Memory:</strong> 16 MB RAM</li></ul>"
+        },
+        "linux_requirements": {
+          "minimum": "<strong>Minimum:</strong><br><ul class=\"bb_ul\"></ul>",
+          "recommended": "<strong>Recommended:</strong><br><ul class=\"bb_ul\"></ul>"
+        },
+        "legal_notice": "Copyright PLA Studios ltd 2026",
+        "price_overview": {
+          "currency": "USD",
+          "initial": 3999,
+          "final": 3999,
+          "discount_percent": 0,
+          "initial_formatted": "",
+          "final_formatted": "$39.99"
+        },
+        "genres": [
+          {
+            "id": "1",
+            "description": "Action"
+          },
+          {
+            "id": "23",
+            "description": "Indie"
+          },
+          {
+            "id": "2",
+            "description": "Strategy"
+          }
+        ],
+        "release_date": {
+          "coming_soon": false,
+          "date": "Oct 18, 2023"
+        }
+      }
+    }
+  }
+}

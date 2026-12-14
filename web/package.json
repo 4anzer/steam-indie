@@ -1,0 +1,21 @@
+{
+  "name": "rilis-indie",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "start": "node local.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "chart.js": "4.6.3",
+    "esbuild": "0.28.2",
+    "lucide": "1.91.0",
+    "mongodb": "7.10.0"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "retrieved": "2026-12-14T06:26:32.777281+00:00",
+  "url": "https://steamspy.com/api.php?request=appdetails&appid=1193160",
+  "data": {
+    "appid": 1193160,
+    "name": "Bomber Fox",
+    "developer": "Laughing Fox Games",
+    "publisher": "Laughing Fox Games",
+    "score_rank": 42,
+    "positive": 2,
+    "negative": 2,
+    "userscore": 50,
+    "owners": "0 .. 20,000",
+    "average_forever": 0,
+    "average_2weeks": 0,
+    "median_forever": 0,
+    "median_2weeks": 0,
+    "price": "499",
+    "initialprice": "499",
+    "discount": "0",
+    "ccu": 0,
+    "languages": "English, Italian, Spanish - Spain, Polish",
+    "genre": "Action, Indie",
+    "tags": {
+      "Action": 58,
+      "Indie": 57,
+      "Singleplayer": 12,
+      "Sci-fi": 11,
+      "Difficult": 11,
+      "Family Friendly": 11,
+      "Robots": 11
+    }
+  }
+}
