@@ -12,8 +12,8 @@ test('Katalog dan ringkasan sesuai audit Python',()=>{
   const r=run({});
   assert.equal(r.summary.n,58490);
   assert.equal(r.years.at(-1).n,15265);
-  assert.equal(r.summary.rev,39900);
-  assert.equal(r.summary.count,51129);
+  assert.equal(r.summary.rev,1617.3);
+  assert.equal(r.summary.count,38107);
   assert.equal(r.summary.reviews,38176);
 });
 test('Rekomendasi sama dengan hasil DuckDB',()=>{
@@ -21,20 +21,20 @@ test('Rekomendasi sama dengan hasil DuckDB',()=>{
   assert.equal(d.total,243);
   assert.equal(d.best.label,'Simulation');
   assert.equal(d.best.n,126);
-  assert.equal(d.best.risk,.5);
+  assert.equal(d.best.risk,.4375);
   assert.equal(d.best.price,13.99);
   assert.equal(d.best.month,4);
-  assert.equal(d.best.rev,283525);
+  assert.equal(d.best.rev,472150);
   assert.equal(d.tags[0].label,'Exploration');
-  assert.equal(d.check.label,'Strategy');
-  assert.equal(d.check.month,2);
+  assert.equal(d.check.label,'Simulation');
+  assert.equal(d.check.month,4);
 });
 test('Genre manual dan batas harga',()=>{
   const {decision:d}=run({view:'choice',choice:'Strategy',budget:20});
-  assert.equal(d.best.month,1);
+  assert.equal(d.best.month,8);
   assert.equal(d.best.price,14.99);
-  assert.equal(d.best.n,83);
-  assert.equal(d.safe.month,4);
+  assert.equal(d.best.n,127);
+  assert.equal(d.safe.month,8);
 });
 test('Seluruh kelompok harga dan periode konsisten',()=>{
   for(const [view,key] of [['trend','monthly'],['price','bands'],['season','seasons']]){

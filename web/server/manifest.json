@@ -2,8 +2,8 @@
   "total": 144946,
   "before": 155369,
   "cutoff": "2026-12-13",
-  "sha256": "ee5fcfbe8c7a0ad24ddc10318921a2b69fe2ae60756105e895ac33535adc03e9",
-  "parquet": "ccd6cbc7a404e8b9bfb8f9511205095330f2bf60d17f9ef25a1fe6155979470f",
+  "sha256": "9c2ecbfbbfaede68492e05ddd22999f88aa1c55609157cc14b78eb451a8ad636",
+  "parquet": "f970fbeb9e90e81bb212c960fc00a65cac949938e1b855aa3f113e3ac96dce18",
   "spy": 2137,
   "store": 44,
   "first": 1997,
@@ -116,7 +116,7 @@
       "_id": null,
       "n": 126,
       "positive": 0.7824943294163036,
-      "at_risk": 63
+      "at_risk": 49
     }
   ]
 }
