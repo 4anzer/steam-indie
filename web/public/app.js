@@ -36,7 +36,7 @@ function nav(){
   $('crumb').textContent=views[view][0];
   $('brief').hidden=view!=='choice';
   const analysis=view!=='data';
-  dataForm.hidden=!analysis||!dataLocal;
+  dataForm.hidden=view!=='data'||!dataLocal;
   document.querySelector('.quick').hidden=!analysis;
   $('filters').hidden=!analysis;
   $('download').hidden=!analysis;
@@ -145,7 +145,7 @@ async function loadData(){
   $('report').setAttribute('aria-busy','true');
   $('report').innerHTML='<p class="loading">Memuat data kelompok…</p>';
   dataLocal=false;
-  dataForm.hidden=true;
+  dataForm.hidden=view!=='data'||!dataLocal;
   try{
     const response=await fetch('/api/masukan',{signal:current.signal});
     let payload={};
@@ -155,7 +155,7 @@ async function loadData(){
     dataLocal=payload.local===true;
     dataItems=Array.isArray(payload.items)?payload.items:Array.isArray(payload)?payload:[];
     clearDataForm();
-    dataForm.hidden=!dataLocal;
+    dataForm.hidden=view!=='data'||!dataLocal;
     const notice=dataLocal?'':'<p class="note data-public" role="status">Data sendiri hanya bisa diubah di komputer kelompok.</p>';
     $('report').innerHTML=notice+dataTable(dataItems);
     syncDataFormAccess();
@@ -165,7 +165,7 @@ async function loadData(){
     dataLocal=false;
     dataItems=[];
     clearDataForm();
-    dataForm.hidden=true;
+    dataForm.hidden=view!=='data'||!dataLocal;
     $('report').innerHTML=`<div class="empty">${html(e.message||'Basis data belum tersambung. Jalankan situs dari komputer kelompok.')}</div>`;
     syncDataFormAccess();
     console.error(e);
