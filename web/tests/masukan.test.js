@@ -1,9 +1,9 @@
-import {describe, test, after} from 'node:test';
+import {describe, test, before, after} from 'node:test';
 import assert from 'node:assert/strict';
 import {Readable} from 'node:stream';
 import net from 'node:net';
 import handler from '../api/masukan.js';
-import {validateMasukan, MasukanError, readItems, closeMasukan, storageOpens} from '../server/masukan.js';
+import {validateMasukan, MasukanError, readItems, closeMasukan, storageOpens, parseStored, sortMasukan, addMasukan, editMasukan, dropMasukan, hasBlobToken, setBlobHooks, blobWriteOptions, blobReadOptions} from '../server/masukan.js';
 
 const NOTICE = 'Data sendiri hanya bisa diubah di komputer kelompok.';
 const HOST = '127.0.0.1';
@@ -44,7 +44,17 @@ function localMongoUp() {
   });
 }
 
-after(async () => { await closeMasukan(); });
+let savedBlob;
+before(() => {
+  savedBlob = process.env.BLOB_READ_WRITE_TOKEN;
+  delete process.env.BLOB_READ_WRITE_TOKEN;
+});
+after(async () => {
+  await closeMasukan();
+  setBlobHooks(null);
+  if (savedBlob === undefined) delete process.env.BLOB_READ_WRITE_TOKEN;
+  else process.env.BLOB_READ_WRITE_TOKEN = savedBlob;
+});
 
 describe('masukan', {concurrency: 1}, () => {
   test('validasi tanpa Mongo', () => {
@@ -112,6 +122,38 @@ describe('masukan', {concurrency: 1}, () => {
     assert.equal(storageOpens(), 0);
   });
 
+  test('logika daftar tanpa jaringan', () => {
+    assert.deepEqual(parseStored(''), []);
+    assert.deepEqual(parseStored('   '), []);
+    assert.deepEqual(parseStored('{"items":[]}'), []);
+    assert.throws(() => parseStored('{'), (err) => err instanceof MasukanError && err.status === 503);
+    const many = Array.from({length: 101}, (_, n) => ({
+      id: 'm-' + n.toString(16).padStart(8, '0'),
+      name: 'Game ' + n,
+      year: 2024,
+      month: 1,
+      price_usd: 1,
+      genres: ['Indie'],
+      tags: [],
+      note: '',
+      created_at: new Date(Date.UTC(2026, 0, 1, 0, 0, n)).toISOString()
+    }));
+    const listed = sortMasukan(many);
+    assert.equal(listed.length, 100);
+    assert.equal(listed[0].id, 'm-' + (100).toString(16).padStart(8, '0'));
+    assert.equal(listed.some((item) => item.created_at === many[0].created_at), false);
+    const added = addMasukan([], {name: 'UJI-CRUD-Logika', year: 2026, month: 12, price_usd: 0, genres: ['Indie'], tags: [], note: ''});
+    assert.match(added.item.id, /^m-[0-9a-f]{8}$/);
+    assert.equal(Object.hasOwn(added.item, '_id'), false);
+    const edited = editMasukan(added.items, added.item.id, {name: 'UJI-CRUD-Logika', year: 2026, month: 12, price_usd: null, genres: ['Indie'], tags: [], note: 'ubah'});
+    assert.equal(edited.item.created_at, added.item.created_at);
+    assert.equal(edited.item.note, 'ubah');
+    assert.equal(dropMasukan(edited.items, added.item.id).length, 0);
+    assert.throws(() => dropMasukan(edited.items, 'bukan'), (err) => err instanceof MasukanError && err.status === 404);
+    assert.equal(hasBlobToken(), false);
+    assert.equal(storageOpens(), 0);
+  });
+
   test('HTTP tanpa Mongo, Host diabaikan, VERCEL tidak membuka klien', async () => {
     const prevUri = process.env.MONGODB_URI;
     const prevVercel = process.env.VERCEL;
@@ -157,11 +199,76 @@ describe('masukan', {concurrency: 1}, () => {
       const deniedHuge = await invoke('POST', '/api/masukan', 'x'.repeat(9000));
       assert.equal(deniedHuge.status, 403);
       assert.equal(storageOpens(), 0);
+      assert.equal(hasBlobToken(), false);
     } finally {
       if (prevUri === undefined) delete process.env.MONGODB_URI;
       else process.env.MONGODB_URI = prevUri;
       if (prevVercel === undefined) delete process.env.VERCEL;
       else process.env.VERCEL = prevVercel;
+      delete process.env.BLOB_READ_WRITE_TOKEN;
+      setBlobHooks(null);
+    }
+  });
+
+  test('token blob membuka formulir tanpa Mongo', async () => {
+    delete process.env.MONGODB_URI;
+    process.env.VERCEL = '1';
+    process.env.BLOB_READ_WRITE_TOKEN = 'uji-lokal';
+    let store = '';
+    let writes = 0;
+    setBlobHooks({
+      async read() { return store; },
+      async write(text, options) {
+        writes += 1;
+        assert.equal(options.pathname, 'masukan.json');
+        assert.equal(options.access, 'private');
+        assert.equal(options.addRandomSuffix, false);
+        assert.equal(options.allowOverwrite, true);
+        assert.equal(options.contentType, 'application/json');
+        assert.equal(Object.hasOwn(options, 'token'), false);
+        store = text;
+      }
+    });
+    try {
+      assert.equal(hasBlobToken(), true);
+      const readOpts = blobReadOptions();
+      assert.equal(readOpts.access, 'private');
+      assert.equal(readOpts.useCache, false);
+      assert.equal(readOpts.token, 'uji-lokal');
+      const writeOpts = blobWriteOptions();
+      assert.equal(writeOpts.access, 'private');
+      assert.equal(writeOpts.addRandomSuffix, false);
+      assert.equal(writeOpts.allowOverwrite, true);
+      assert.equal(writeOpts.contentType, 'application/json');
+      assert.equal(writeOpts.token, 'uji-lokal');
+      const empty = await invoke('GET', '/api/masukan');
+      assert.equal(empty.status, 200);
+      assert.equal(empty.body, '{"items":[],"local":true}');
+      assert.equal(Object.hasOwn(JSON.parse(empty.body), 'notice'), false);
+      const post = await invoke('POST', '/api/masukan', {
+        name: 'UJI-CRUD-Blob', year: 2026, month: 6, price_usd: 3, genres: 'Indie', tags: [], note: '', _id: 'm-00000000'
+      });
+      assert.equal(post.status, 201);
+      const created = JSON.parse(post.body).item;
+      assert.match(created.id, /^m-[0-9a-f]{8}$/);
+      assert.notEqual(created.id, 'm-00000000');
+      assert.equal(/blob\.vercel|vercel-storage/i.test(post.body), false);
+      const got = await invoke('GET', '/api/masukan');
+      const listed = JSON.parse(got.body);
+      assert.equal(listed.local, true);
+      assert.equal(listed.items[0].id, created.id);
+      assert.equal(listed.notice, undefined);
+      const removed = await invoke('DELETE', '/api/masukan?id=' + created.id);
+      assert.equal(removed.status, 200);
+      assert.equal(JSON.parse(await invoke('GET', '/api/masukan').then((res) => res.body)).items.length, 0);
+      const huge = await invoke('POST', '/api/masukan', 'x'.repeat(9000));
+      assert.equal(huge.status, 413);
+      assert.equal(writes, 2);
+      assert.equal(storageOpens(), 0);
+    } finally {
+      delete process.env.BLOB_READ_WRITE_TOKEN;
+      delete process.env.VERCEL;
+      setBlobHooks(null);
     }
   });
 

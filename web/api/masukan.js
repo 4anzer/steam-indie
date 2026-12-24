@@ -1,4 +1,4 @@
-import {MasukanError, validateMasukan, listMasukan, createMasukan, updateMasukan, deleteMasukan} from '../server/masukan.js';
+import {MasukanError, validateMasukan, listMasukan, createMasukan, updateMasukan, deleteMasukan, hasBlobToken, listBlob, createBlob, updateBlob, deleteBlob} from '../server/masukan.js';
 
 const MSG = {
   400: 'Periksa nama, tahun, dan harga.',
@@ -9,7 +9,7 @@ const MSG = {
 };
 const LIMIT = 8192;
 
-// Kunci cloud hanya dari variabel VERCEL. Header Host dan alamat soket tidak dipakai.
+// Token blob membuka formulir. Tanpa token, VERCEL tetap mengunci. Host dan soket tidak dipakai.
 function onVercel() {
   return process.env.VERCEL !== undefined;
 }
@@ -48,6 +48,10 @@ export default async function handler(req, res) {
       res.setHeader('Allow', 'GET, POST, PATCH, DELETE');
       res.statusCode = 405;
       return res.end('{}');
+    }
+    if (hasBlobToken()) {
+      await handleBlob(req, res, method);
+      return;
     }
     if (onVercel()) {
       if (method === 'GET') {
@@ -92,9 +96,45 @@ export default async function handler(req, res) {
     return res.end(JSON.stringify({item}));
   } catch (err) {
     const status = err instanceof MasukanError ? err.status : 503;
-    // Pesan driver dan alamat basis data tidak ikut ke respons.
+    // Pesan driver, alamat, dan token tidak ikut ke respons.
     if (status === 503) console.error('Rilis Indie', 'masukan', err.name, err.code || 'internal');
     res.statusCode = status;
-    return res.end(JSON.stringify({error: MSG[status] || MSG[503]}));
+    const error = (err instanceof MasukanError && err.safe) || MSG[status] || MSG[503];
+    return res.end(JSON.stringify({error}));
   }
+}
+
+async function handleBlob(req, res, method) {
+  const url = new URL(req.url || '/api/masukan', 'http://localhost');
+  const id = url.searchParams.get('id');
+  if (method === 'GET') {
+    if (declaredLength(req) > LIMIT) throw new MasukanError(413);
+    const items = await listBlob();
+    res.statusCode = 200;
+    return res.end(JSON.stringify({items, local: true}));
+  }
+  if (method === 'DELETE') {
+    if (declaredLength(req) > LIMIT) throw new MasukanError(413);
+    await deleteBlob(id);
+    res.statusCode = 200;
+    return res.end(JSON.stringify({ok: true}));
+  }
+  const raw = await readBody(req);
+  let body = null;
+  if (raw.length) {
+    try {
+      body = JSON.parse(raw.toString('utf8'));
+    } catch {
+      throw new MasukanError(400);
+    }
+  }
+  const fields = validateMasukan(body);
+  if (method === 'POST') {
+    const item = await createBlob(fields);
+    res.statusCode = 201;
+    return res.end(JSON.stringify({item}));
+  }
+  const item = await updateBlob(id, fields);
+  res.statusCode = 200;
+  return res.end(JSON.stringify({item}));
 }
