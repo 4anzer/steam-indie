@@ -1,10 +1,10 @@
-import {createIcons, LayoutDashboard, ChartLine, Compass, Tags, CalendarDays, Telescope,
+import {createIcons, LayoutDashboard, ChartLine, Compass, Tags, CalendarDays, Telescope, Plus,
   SlidersHorizontal, Download, Moon, Sun, Menu, ArrowRight, ArrowUpRight, ChevronRight,
   BookOpen, X, Gamepad2, Users, CircleDollarSign, ThumbsUp} from 'lucide';
 import {money,pct,num} from './format.js';
 import {clear,plot,scatter} from './charts.js';
 
-const icons=()=>createIcons({icons:{LayoutDashboard,ChartLine,Compass,Tags,CalendarDays,Telescope,SlidersHorizontal,
+const icons=()=>createIcons({icons:{LayoutDashboard,ChartLine,Compass,Tags,CalendarDays,Telescope,Plus,SlidersHorizontal,
   Download,Moon,Sun,Menu,ArrowRight,ArrowUpRight,ChevronRight,BookOpen,X,Gamepad2,Users,CircleDollarSign,ThumbsUp}});
 const $=id=>document.getElementById(id);
 const html=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -18,8 +18,12 @@ const views={
   market:['Persaingan','compass','Peta persaingan'],
   price:['Harga','tags','Harga dan permintaan'],
   season:['Musim rilis','calendar-days','Musim rilis'],
-  choice:['Rekomendasi','telescope','Rencana rilis']
+  choice:['Rekomendasi','telescope','Rencana rilis'],
+  data:['Data sendiri','plus','Data sendiri']
 };
+const dataIntro='Game yang ditambahkan kelompok. Angka analisis di halaman lain tetap memakai katalog Steam.';
+const dataForm=$('dataform');
+let dataLocal=false,dataEdit=null,dataBusy=false,dataItems=[];
 const root=document.documentElement;
 const panel=$('panel');
 const initial={from:'2020',to:'2025',min:'0',max:'999.99',genre:'',tag:'',mode:'all',indie:'1'};
@@ -30,8 +34,14 @@ function nav(){
   $('nav').innerHTML=Object.entries(views).map(([key,[title,symbol]])=>
     `<a href="#${key}" ${view===key?'aria-current="page"':''}>${icon(symbol)}${title}</a>`).join('');
   $('crumb').textContent=views[view][0];
-  $('title').textContent=view==='overview'&&filters.indie==='0'?'Pasar game Steam':views[view][2];
   $('brief').hidden=view!=='choice';
+  const analysis=view!=='data';
+  dataForm.hidden=!analysis||!dataLocal;
+  document.querySelector('.quick').hidden=!analysis;
+  $('filters').hidden=!analysis;
+  $('download').hidden=!analysis;
+  $('title').textContent=view==='data'?views.data[2]:view==='overview'&&filters.indie==='0'?'Pasar game Steam':views[view][2];
+  if(view==='data')$('context').textContent=dataIntro;
   document.title=views[view][0]+' · Rilis Indie';
   icons();
 }
@@ -72,7 +82,112 @@ function apply(next){
   filtersOpen(false);
   load();
 }
+const splitCsv=s=>String(s??'').split(',').map(x=>x.trim()).filter(Boolean);
+const joinCsv=a=>Array.isArray(a)?a.join(', '):'';
+const rowId=r=>r?.id??r?._id??'';
+function setDataFormMode(edit){
+  dataEdit=edit||null;
+  $('data-submit').textContent=edit?'Simpan perubahan':'Tambah game';
+  $('data-delete').hidden=!edit||!dataLocal;
+  $('data-cancel').hidden=!edit||!dataLocal;
+}
+function fillDataForm(item){
+  const f=dataForm.elements;
+  f.name.value=item?.name??'';
+  f.year.value=item?.year??'';
+  f.month.value=item?.month??'';
+  f.price_usd.value=item?.price_usd??'';
+  f.genres.value=joinCsv(item?.genres);
+  f.tags.value=joinCsv(item?.tags);
+  f.note.value=item?.note??'';
+}
+function clearDataForm(){
+  dataForm.reset();
+  $('data-error').textContent='';
+  setDataFormMode(null);
+}
+function validDataBody(body){
+  if(!String(body.name??'').trim())return false;
+  const year=Number(body.year);
+  if(!Number.isFinite(year))return false;
+  const price=Number(body.price_usd);
+  if(!Number.isFinite(price)||price<0)return false;
+  return true;
+}
+function dataTable(items){
+  if(!items.length)return `<div class="empty data-empty"><strong>Belum ada data kelompok.</strong><p>Isi formulir di atas untuk menambahkan game.</p></div>`;
+  const rows=items.map(r=>{
+    const id=html(rowId(r));
+    const genres=html(joinCsv(r.genres));
+    const tags=html(joinCsv(r.tags));
+    const month=r.month?html(mo(r.month)):'—';
+    return `<tr data-id="${id}"><td>${html(r.name)}</td><td>${html(r.year??'—')}</td><td>${month}</td><td>${html(money(r.price_usd))}</td><td>${genres}</td><td>${tags}</td><td>${html(r.note??'')}</td><td class="data-act">${dataLocal?`<button type="button" data-edit="${id}">Ubah</button>`:''}</td></tr>`;
+  }).join('');
+  return `<article class="box data-box"><div class="sectionhead"><h2>Daftar game kelompok</h2></div><div class="scroll"><table class="data-table"><thead><tr><th>Nama game</th><th>Tahun</th><th>Bulan</th><th>Harga</th><th>Genre</th><th>Tag</th><th>Catatan</th><th></th></tr></thead><tbody>${rows}</tbody></table></div></article>`;
+}
+function syncDataFormAccess(){
+  const ro=!dataLocal||dataBusy;
+  for(const el of dataForm.elements)if(el.name)el.disabled=ro;
+  $('data-submit').disabled=ro;
+  $('data-delete').disabled=ro;
+  $('data-cancel').disabled=ro;
+  setDataFormMode(dataEdit);
+}
+async function loadData(){
+  controller?.abort();
+  const current=new AbortController();
+  controller=current;
+  nav();
+  $('notice').textContent='';
+  $('data-error').textContent='';
+  $('download').disabled=true;
+  clear();
+  $('report').setAttribute('aria-busy','true');
+  $('report').innerHTML='<p class="loading">Memuat data kelompok…</p>';
+  dataLocal=false;
+  dataForm.hidden=true;
+  try{
+    const response=await fetch('/api/masukan',{signal:current.signal});
+    let payload={};
+    try{payload=await response.json()}catch{}
+    if(current.signal.aborted)return;
+    if(!response.ok)throw new Error(payload.error||'Basis data belum tersambung. Jalankan situs dari komputer kelompok.');
+    dataLocal=payload.local===true;
+    dataItems=Array.isArray(payload.items)?payload.items:Array.isArray(payload)?payload:[];
+    clearDataForm();
+    dataForm.hidden=!dataLocal;
+    const notice=dataLocal?'':'<p class="note data-public" role="status">Data sendiri hanya bisa diubah di komputer kelompok.</p>';
+    $('report').innerHTML=notice+dataTable(dataItems);
+    syncDataFormAccess();
+    icons();
+  }catch(e){
+    if(current.signal.aborted)return;
+    dataLocal=false;
+    dataItems=[];
+    clearDataForm();
+    dataForm.hidden=true;
+    $('report').innerHTML=`<div class="empty">${html(e.message||'Basis data belum tersambung. Jalankan situs dari komputer kelompok.')}</div>`;
+    syncDataFormAccess();
+    console.error(e);
+  }finally{dataBusy=false;syncDataFormAccess();if(!current.signal.aborted)$('report').removeAttribute('aria-busy')}
+}
+async function saveData(body){
+  const edit=dataEdit;
+  const url=edit?'/api/masukan?id='+encodeURIComponent(edit):'/api/masukan';
+  const response=await fetch(url,{method:edit?'PATCH':'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  let payload={};
+  try{payload=await response.json()}catch{}
+  if(!response.ok)throw new Error(payload.error||'Basis data belum tersambung. Jalankan situs dari komputer kelompok.');
+}
+async function removeData(){
+  const response=await fetch('/api/masukan?id='+encodeURIComponent(dataEdit),{method:'DELETE'});
+  let payload={};
+  try{payload=await response.json()}catch{}
+  if(!response.ok)throw new Error(payload.error||'Basis data belum tersambung. Jalankan situs dari komputer kelompok.');
+}
+
 async function load(){
+  if(view==='data'){loadData();return}
   controller?.abort();
   const current=new AbortController();
   controller=current;
@@ -240,6 +355,16 @@ function render(){
 }
 $('report').onclick=e=>{
   const btn=e.target.closest('button');if(!btn)return;
+  if(btn.dataset.edit){
+    const item=dataItems.find(r=>String(rowId(r))===btn.dataset.edit);
+    if(!item)return;
+    fillDataForm(item);
+    setDataFormMode(rowId(item));
+    syncDataFormAccess();
+    $('data-error').textContent='';
+    dataForm.scrollIntoView({behavior:'smooth',block:'nearest'});
+    return;
+  }
   const {action,val,sort}=btn.dataset;
   if(sort!==undefined){
     const el=btn.closest('table'),s=tables[+el.id.slice(1)],idx=+sort;
@@ -292,6 +417,50 @@ panel.onsubmit=e=>{
 $('brief').onsubmit=e=>{
   e.preventDefault();selection=$('choice').value;budget=$('budget').value;load();
 };
+dataForm.onsubmit=async e=>{
+  e.preventDefault();
+  if(!dataLocal||dataBusy)return;
+  const f=dataForm.elements;
+  const body={
+    name:String(f.name.value??'').trim(),
+    year:f.year.value===''?'':Number(f.year.value),
+    month:f.month.value===''?'':Number(f.month.value),
+    price_usd:Number(f.price_usd.value),
+    genres:splitCsv(f.genres.value),
+    tags:splitCsv(f.tags.value),
+    note:String(f.note.value??'').trim()
+  };
+  if(!validDataBody(body)){$('data-error').textContent='Periksa nama, tahun, dan harga.';return}
+  $('data-error').textContent='';
+  const wasEdit=!!dataEdit;
+  dataBusy=true;
+  syncDataFormAccess();
+  try{
+    await saveData(body);
+    await loadData();
+    $('notice').textContent=wasEdit?'Game diperbarui.':'Game tersimpan.';
+  }catch(err){
+    $('data-error').textContent=err.message;
+    dataBusy=false;
+    syncDataFormAccess();
+  }
+};
+$('data-delete').onclick=async ()=>{
+  if(!dataEdit||!dataLocal||dataBusy)return;
+  if(!confirm('Hapus game ini dari data kelompok?'))return;
+  dataBusy=true;
+  syncDataFormAccess();
+  try{
+    await removeData();
+    await loadData();
+    $('notice').textContent='Game dihapus.';
+  }catch(err){
+    $('data-error').textContent=err.message;
+    dataBusy=false;
+    syncDataFormAccess();
+  }
+};
+$('data-cancel').onclick=()=>{clearDataForm();$('notice').textContent='';syncDataFormAccess()};
 function route(){
   const key=location.hash.slice(1);
   view=Object.hasOwn(views,key)?key:'overview';

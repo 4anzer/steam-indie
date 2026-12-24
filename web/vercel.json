@@ -3,7 +3,7 @@
   "framework": null,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
-  "functions": {"api/analisis.js":{"includeFiles":"server/**","maxDuration":30}},
+  "functions": {"api/analisis.js":{"includeFiles":"server/**","maxDuration":30},"api/masukan.js":{"includeFiles":"server/masukan.js","maxDuration":10}},
   "headers": [{"source":"/(.*)","headers":[
     {"key":"X-Content-Type-Options","value":"nosniff"},
     {"key":"X-Frame-Options","value":"DENY"},
